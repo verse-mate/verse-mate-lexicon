@@ -41,6 +41,7 @@ export interface LexEntry {
   related?: RelatedWord[];
   /** Long-form lexicon note shown in the expanded view. */
   notes?: string;
+  notesScope?: readonly string[];
 }
 
 export interface AlignedToken {
