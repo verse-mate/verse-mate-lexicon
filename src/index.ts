@@ -117,17 +117,25 @@ const alignmentCache: Map<string, ChapterAlignment> = new Map();
  * Keyed on the generated lexicon's identity so a hot reload that swaps the module rebuilds
  * rather than serving a stale index.
  */
-let mergedLexiconCache: { source: unknown; value: Record<LemmaKey, LexEntry> } | null = null;
+const mergedLexiconCache = new WeakMap<object, Map<string, Record<LemmaKey, LexEntry>>>();
 
-function getMergedLexicon(generatedLexicon: GeneratedLexicon): Record<LemmaKey, LexEntry> {
-  if (mergedLexiconCache && mergedLexiconCache.source === generatedLexicon) {
-    return mergedLexiconCache.value;
+function getMergedLexicon(
+  generatedLexicon: GeneratedLexicon,
+  bookId: number,
+): Record<LemmaKey, LexEntry> {
+  const scope = scopeKey(bookId);
+  let byScope = mergedLexiconCache.get(generatedLexicon);
+  if (!byScope) {
+    byScope = new Map();
+    mergedLexiconCache.set(generatedLexicon, byScope);
   }
+  const cached = byScope.get(scope);
+  if (cached) return cached;
   const value: Record<LemmaKey, LexEntry> = {
     ...(generatedLexicon as Record<LemmaKey, LexEntry>),
-    ...HAND_LEXICON,
+    ...handLexiconForBook(bookId),
   };
-  mergedLexiconCache = { source: generatedLexicon, value };
+  byScope.set(scope, value);
   return value;
 }
 
@@ -151,33 +159,31 @@ export function entryForBook(entry: LexEntry, bookId: number): LexEntry {
   return stripped;
 }
 
-const bookLexiconCache = new WeakMap<object, Map<string, Record<LemmaKey, LexEntry>>>();
-
-function mergedLexiconForBook(
-  merged: Record<LemmaKey, LexEntry>,
-  bookId: number,
-): Record<LemmaKey, LexEntry> {
+function scopeKey(bookId: number): string {
   const book = getBookSlug(bookId) ?? '';
-  const cacheKey = SCOPED_BOOKS.has(book) ? book : '';
-  let byBook = bookLexiconCache.get(merged);
-  if (!byBook) {
-    byBook = new Map();
-    bookLexiconCache.set(merged, byBook);
+  return SCOPED_BOOKS.has(book) ? book : '';
+}
+
+const handByScope = new Map<string, Record<LemmaKey, LexEntry>>();
+
+function handLexiconForBook(bookId: number): Record<LemmaKey, LexEntry> {
+  const scope = scopeKey(bookId);
+  let hand = handByScope.get(scope);
+  if (!hand) {
+    hand = {};
+    for (const [slug, entry] of Object.entries(HAND_LEXICON)) hand[slug] = entryForBook(entry, bookId);
+    handByScope.set(scope, hand);
   }
-  const cached = byBook.get(cacheKey);
-  if (cached) return cached;
-  const value: Record<LemmaKey, LexEntry> = { ...merged };
-  for (const slug of SCOPED_SLUGS) {
-    if (value[slug]) value[slug] = entryForBook(value[slug], bookId);
-  }
-  byBook.set(cacheKey, value);
-  return value;
+  return hand;
 }
 
 let strongsToSlugCache: { source: unknown; value: Record<string, LemmaKey> } | null = null;
 
-function getStrongsToSlug(mergedLexicon: Record<LemmaKey, LexEntry>): Record<string, LemmaKey> {
-  if (strongsToSlugCache && strongsToSlugCache.source === mergedLexicon) {
+function getStrongsToSlug(
+  generatedLexicon: GeneratedLexicon,
+  mergedLexicon: Record<LemmaKey, LexEntry>,
+): Record<string, LemmaKey> {
+  if (strongsToSlugCache && strongsToSlugCache.source === generatedLexicon) {
     return strongsToSlugCache.value;
   }
   const value: Record<string, LemmaKey> = {};
@@ -185,7 +191,7 @@ function getStrongsToSlug(mergedLexicon: Record<LemmaKey, LexEntry>): Record<str
     const sKey = normalizeStrongs(entry?.strongs);
     if (sKey && !(sKey in value)) value[sKey] = lemmaSlug;
   }
-  strongsToSlugCache = { source: mergedLexicon, value };
+  strongsToSlugCache = { source: generatedLexicon, value };
   return value;
 }
 
@@ -380,11 +386,9 @@ function lightStrongsToSlug(light: LightLexicon): Record<string, LemmaKey> {
  * `loadAlignmentFor`'s `lexicon` gives on the full path, so a popover can switch to this without
  * changing anything it renders.
  */
-export async function lookupLemma(slug: LemmaKey, bookId?: number): Promise<LexEntry | null> {
+export async function lookupLemma(slug: LemmaKey, bookId: number): Promise<LexEntry | null> {
   const generated = await loadGeneratedLexicon();
-  const entry = getMergedLexicon(generated)[slug];
-  if (!entry) return null;
-  return bookId === undefined ? entry : entryForBook(entry, bookId);
+  return getMergedLexicon(generated, bookId)[slug] ?? null;
 }
 
 export interface LoadAlignmentOptions {
@@ -476,11 +480,11 @@ export async function loadAlignmentFor(
           strongsToSlug: timedSync('lex.strongs', () => lightStrongsToSlug(light)),
         }))
       : timed('lex.import.full', () => loadGeneratedLexicon()).then((generated) => {
-          const merged = timedSync('lex.merge.full', () => getMergedLexicon(generated));
+          const merged = timedSync('lex.merge.full', () => getMergedLexicon(generated, bookId));
           return {
             light: null,
             full: merged,
-            strongsToSlug: timedSync('lex.strongs', () => getStrongsToSlug(merged)),
+            strongsToSlug: timedSync('lex.strongs', () => getStrongsToSlug(generated, merged)),
           };
         }),
     timed('contextual.import', () => loadContextual()),
@@ -578,7 +582,7 @@ export async function loadAlignmentFor(
   const mergedLexicon =
     resolved.light && usedSlugs
       ? timedSync('lexicon.scope', () => lightLexiconFor(resolved.light!, usedSlugs, bookId))
-      : timedSync('lexicon.book', () => mergedLexiconForBook(resolved.full!, bookId));
+      : resolved.full!;
 
   const alignment: ChapterAlignment = {
     bookId: raw.bookId,

@@ -1,9 +1,12 @@
 import { describe, expect, test } from 'bun:test';
-import { entryForBook, loadAlignmentFor, loadStrongsIndex, lookupLemma } from '../src/index';
+import { BOOK_SLUGS, entryForBook, loadAlignmentFor, loadStrongsIndex, lookupLemma } from '../src/index';
 import { LEXICON } from '../src/lemmas';
 
 const LUKE = 42;
 const JAMES = 59;
+const MATTHEW = 40;
+const PHILIPPIANS = 50;
+const UNKNOWN_BOOK = 999;
 
 const jamesNote = LEXICON.peirasmos.notes;
 
@@ -24,12 +27,26 @@ describe('a passage-bound note stays in its passage', () => {
     }
   });
 
-  test('lookupLemma and the Strong\'s index honour the book', async () => {
+  test('lookupLemma honours the book', async () => {
     expect((await lookupLemma('peirasmos', LUKE))?.notes).toBeUndefined();
     expect((await lookupLemma('peirasmos', JAMES))?.notes).toBe(jamesNote);
+  });
+
+  test('an entry from the Strong\'s index is scoped with entryForBook', async () => {
     const bundled = (await loadStrongsIndex()).G3986;
     expect(entryForBook(bundled, LUKE).notes).toBeUndefined();
     expect(entryForBook(bundled, JAMES).notes).toBe(jamesNote);
+    expect(entryForBook(bundled, UNKNOWN_BOOK).notes).toBeUndefined();
+  });
+
+  test('reading James first does not leak its notes into the next book', async () => {
+    for (const lite of [false, true]) {
+      const james = await loadAlignmentFor(JAMES, 1, { lite });
+      expect(james?.lexicon.peirasmos?.notes).toBe(jamesNote);
+      const matthew = await loadAlignmentFor(MATTHEW, 6, { lite });
+      expect(matthew?.lexicon.peirasmos?.basicGloss).toBeTruthy();
+      expect(matthew?.lexicon.peirasmos?.notes).toBeUndefined();
+    }
   });
 
   test('a note with no scope shows everywhere', async () => {
@@ -55,10 +72,20 @@ describe('a passage-bound note stays in its passage', () => {
   });
 
   test('desmos keeps its Philippians note in Philippians only', async () => {
-    const phil = await loadAlignmentFor(50, 1, { lite: true });
-    const luke = await loadAlignmentFor(LUKE, 8, { lite: true });
-    expect(phil?.lexicon.desmos?.notes).toBe(LEXICON.desmos.notes);
-    expect(luke?.lexicon.desmos?.basicGloss).toBeTruthy();
-    expect(luke?.lexicon.desmos?.notes).toBeUndefined();
+    for (const lite of [false, true]) {
+      const phil = await loadAlignmentFor(PHILIPPIANS, 1, { lite });
+      const luke = await loadAlignmentFor(LUKE, 8, { lite });
+      expect(phil?.lexicon.desmos?.notes).toBe(LEXICON.desmos.notes);
+      expect(luke?.lexicon.desmos?.basicGloss).toBeTruthy();
+      expect(luke?.lexicon.desmos?.notes).toBeUndefined();
+    }
+  });
+
+  test('every scope names a real book', () => {
+    const books = new Set(Object.values(BOOK_SLUGS));
+    const unknown = Object.entries(LEXICON).flatMap(([k, e]) =>
+      (e.notesScope ?? []).filter((book) => !books.has(book)).map((book) => `${k}: ${book}`),
+    );
+    expect(unknown).toEqual([]);
   });
 });
