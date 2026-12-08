@@ -2292,7 +2292,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'desmos',
     pronunciation: 'des-MOSS',
     strongs: 'G1199',
-    notesScope: ['james'],
+    notesScope: ['philippians'],
     pos: 'Noun (masc.)',
     basicGloss: 'a bond, fetter, imprisonment',
     semanticRange: [
@@ -2607,7 +2607,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'morphē',
     pronunciation: 'mor-FAY',
     strongs: 'G3444',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'form, the expression of essential being',
     semanticRange: [
@@ -2954,7 +2953,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'ba.ra',
     pronunciation: 'bah-RAH',
     strongs: 'H1254',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to create — bringing into being what was not',
     semanticRange: [
