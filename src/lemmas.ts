@@ -20,6 +20,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'adelphos',
     pronunciation: 'ah-del-FOSS',
     strongs: 'G80',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'brother, fellow believer',
     semanticRange: [
@@ -65,6 +66,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'aiteō',
     pronunciation: 'ai-TEH-oh',
     strongs: 'G154',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to ask, request, beg',
     semanticRange: [
@@ -87,6 +89,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'akatastasia',
     pronunciation: 'ah-kat-as-tas-EE-ah',
     strongs: 'G181',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'disorder, instability, anarchy',
     semanticRange: [
@@ -109,6 +112,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'akroatēs',
     pronunciation: 'ak-roh-ah-TACE',
     strongs: 'G202',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'a hearer, one who listens',
     semanticRange: [
@@ -131,6 +135,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'aleiphō',
     pronunciation: 'ah-LAY-fo',
     strongs: 'G218',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to anoint with oil',
     semanticRange: [
@@ -153,6 +158,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'anōthen',
     pronunciation: 'AH-no-then',
     strongs: 'G509',
+    notesScope: ['james'],
     pos: 'Adverb',
     basicGloss: 'from above, from the beginning, anew',
     semanticRange: [
@@ -195,6 +201,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'aparchē',
     pronunciation: 'ap-ar-KHAY',
     strongs: 'G536',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'firstfruits, the first portion offered to God',
     semanticRange: [
@@ -217,6 +224,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'aspilos',
     pronunciation: 'AH-spih-loss',
     strongs: 'G784',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'unstained, unblemished',
     semanticRange: [
@@ -261,6 +269,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'basilikos',
     pronunciation: 'bah-sih-lee-KOSS',
     strongs: 'G937',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'royal, befitting a king',
     semanticRange: [
@@ -282,6 +291,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'chalinagōgeō',
     pronunciation: 'khal-in-ah-go-GEH-oh',
     strongs: 'G5468',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to bridle, to lead by a bit',
     semanticRange: [
@@ -302,6 +312,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'charis',
     pronunciation: 'KHAR-iss',
     strongs: 'G5485',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'grace, favor, undeserved kindness',
     semanticRange: [
@@ -326,6 +337,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'chrusodaktulios',
     pronunciation: 'khroo-soh-dak-TOO-lee-oss',
     strongs: 'G5554',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'gold-ringed, wearing a gold ring',
     semanticRange: [
@@ -367,6 +379,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'daimoniōdēs',
     pronunciation: 'dai-mon-ee-OH-dace',
     strongs: 'G1141',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'demonic, of the demons',
     semanticRange: [
@@ -387,6 +400,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'diabolos',
     pronunciation: 'dee-AH-bol-oss',
     strongs: 'G1228',
+    notesScope: ['james'],
     pos: 'Noun / Adjective',
     basicGloss: 'slanderer, the devil',
     semanticRange: [
@@ -431,6 +445,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'dikaioō',
     pronunciation: 'dih-kai-OH-oh',
     strongs: 'G1344',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to declare righteous, to vindicate',
     semanticRange: [
@@ -454,6 +469,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'dikaiosynē',
     pronunciation: 'dih-kai-oh-SOO-nay',
     strongs: 'G1343',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'righteousness — covenant rightness with God and neighbor',
     semanticRange: [
@@ -477,6 +493,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'dipsuchos',
     pronunciation: 'DIP-soo-khoss',
     strongs: 'G1374',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'two-souled, divided in loyalty',
     semanticRange: [
@@ -499,6 +516,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'dokimion',
     pronunciation: 'doh-KIH-mee-on',
     strongs: 'G1383',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'a testing, the proving of something genuine',
     semanticRange: [
@@ -521,6 +539,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'doulos',
     pronunciation: 'DOO-loss',
     strongs: 'G1401',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'bondservant, slave',
     semanticRange: [
@@ -544,6 +563,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'echthra',
     pronunciation: 'EKH-thra',
     strongs: 'G2189',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'enmity, hostility',
     semanticRange: [
@@ -565,6 +585,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'eirēnikos',
     pronunciation: 'ay-ray-nih-KOSS',
     strongs: 'G1516',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'peaceable, peace-making',
     semanticRange: [
@@ -587,6 +608,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'eleos',
     pronunciation: 'EH-leh-oss',
     strongs: 'G1656',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'mercy, compassion toward the suffering',
     semanticRange: [
@@ -609,6 +631,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'eleutheria',
     pronunciation: 'el-ew-ther-EE-ah',
     strongs: 'G1657',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'freedom, liberty',
     semanticRange: [
@@ -631,6 +654,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'elaion',
     pronunciation: 'EH-lai-on',
     strongs: 'G1637',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'olive oil',
     semanticRange: [
@@ -675,6 +699,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'engizō',
     pronunciation: 'eng-GEED-zo',
     strongs: 'G1448',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to come near, approach',
     semanticRange: [
@@ -696,6 +721,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'entolē',
     pronunciation: 'en-toh-LAY',
     strongs: 'G1785',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'a commandment, an order',
     semanticRange: [
@@ -717,6 +743,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'epigeios',
     pronunciation: 'eh-PIH-gay-oss',
     strongs: 'G1919',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'earthly, of this lower world',
     semanticRange: [
@@ -760,6 +787,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'ergon',
     pronunciation: 'EHR-gon',
     strongs: 'G2041',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'work, deed, action',
     semanticRange: [
@@ -783,6 +811,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'eritheia',
     pronunciation: 'er-ih-THAY-ah',
     strongs: 'G2052',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'selfish ambition, partisan rivalry',
     semanticRange: [
@@ -825,6 +854,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'eulogeō',
     pronunciation: 'yoo-log-EH-oh',
     strongs: 'G2127',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to bless, to speak well of',
     semanticRange: [
@@ -847,6 +877,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'exomologeō',
     pronunciation: 'ex-om-ol-og-EH-oh',
     strongs: 'G1843',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to confess openly, to acknowledge fully',
     semanticRange: [
@@ -888,6 +919,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'glōssa',
     pronunciation: 'GLOH-sah',
     strongs: 'G1100',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'tongue, language',
     semanticRange: [
@@ -909,6 +941,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'hagnos',
     pronunciation: 'hag-NOSS',
     strongs: 'G53',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'pure, holy, undefiled',
     semanticRange: [
@@ -954,6 +987,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'haplōs',
     pronunciation: 'hap-LOSE',
     strongs: 'G574',
+    notesScope: ['james'],
     pos: 'Adverb',
     basicGloss: 'generously / single-mindedly / without reservation',
     semanticRange: [
@@ -976,6 +1010,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'hēdonē',
     pronunciation: 'hay-don-AY',
     strongs: 'G2237',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'pleasure, sensual gratification',
     semanticRange: [
@@ -997,6 +1032,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'holoklēros',
     pronunciation: 'hol-OK-lay-ross',
     strongs: 'G3648',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'whole in every part, intact, undamaged',
     semanticRange: [
@@ -1019,6 +1055,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'horkos',
     pronunciation: 'HOR-koss',
     strongs: 'G3727',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'an oath, a sworn vow',
     semanticRange: [
@@ -1039,6 +1076,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'hyperēphanos',
     pronunciation: 'hoo-per-AY-fan-oss',
     strongs: 'G5244',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'arrogant, showing oneself above others',
     semanticRange: [
@@ -1061,6 +1099,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'huetos',
     pronunciation: 'hoo-eh-TOSS',
     strongs: 'G5205',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'rain',
     semanticRange: [
@@ -1081,6 +1120,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'hypomonē',
     pronunciation: 'hoo-pom-on-AY',
     strongs: 'G5281',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'steadfast endurance, patient remaining-under',
     semanticRange: [
@@ -1125,6 +1165,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'iaomai',
     pronunciation: 'ee-AH-oh-mai',
     strongs: 'G2390',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to heal, to restore to wholeness',
     semanticRange: [
@@ -1146,6 +1187,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'karpos',
     pronunciation: 'kar-POSS',
     strongs: 'G2590',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'fruit, produce, result',
     semanticRange: [
@@ -1167,6 +1209,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'katalaleō',
     pronunciation: 'kat-al-al-EH-oh',
     strongs: 'G2635',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to speak against, to slander',
     semanticRange: [
@@ -1188,6 +1231,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'katara',
     pronunciation: 'kat-AH-rah',
     strongs: 'G2671',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'a curse, an imprecation',
     semanticRange: [
@@ -1209,6 +1253,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'kosmos',
     pronunciation: 'KOSS-moss',
     strongs: 'G2889',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'world, ordered system, adornment',
     semanticRange: [
@@ -1231,6 +1276,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'krisis',
     pronunciation: 'KREE-sis',
     strongs: 'G2920',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'judgment, decision, verdict',
     semanticRange: [
@@ -1277,6 +1323,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'logos',
     pronunciation: 'LO-goss',
     strongs: 'G3056',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'word, message, account, reason',
     semanticRange: [
@@ -1301,6 +1348,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'makrothumia',
     pronunciation: 'mak-roh-thoo-MEE-ah',
     strongs: 'G3115',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'long-suffering, patience with people',
     semanticRange: [
@@ -1323,6 +1371,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'moichalis',
     pronunciation: 'moy-khal-EES',
     strongs: 'G3428',
+    notesScope: ['james'],
     pos: 'Noun (fem.) / Adjective',
     basicGloss: 'adulteress',
     semanticRange: [
@@ -1345,6 +1394,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'nekros',
     pronunciation: 'neh-KROSS',
     strongs: 'G3498',
+    notesScope: ['james'],
     pos: 'Adjective / Noun',
     basicGloss: 'dead, a corpse',
     semanticRange: [
@@ -1367,6 +1417,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'nomos',
     pronunciation: 'NO-moss',
     strongs: 'G3551',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'law — the Torah, or a binding principle',
     semanticRange: [
@@ -1390,6 +1441,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'omnyō',
     pronunciation: 'OM-noo-oh',
     strongs: 'G3660',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to swear, take an oath',
     semanticRange: [
@@ -1410,6 +1462,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'orgē',
     pronunciation: 'or-GAY',
     strongs: 'G3709',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'settled anger, wrath',
     semanticRange: [
@@ -1432,6 +1485,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'orphanos',
     pronunciation: 'or-fan-OSS',
     strongs: 'G3737',
+    notesScope: ['james'],
     pos: 'Adjective / Noun',
     basicGloss: 'orphaned, bereft of parents',
     semanticRange: [
@@ -1474,6 +1528,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'peirasmos',
     pronunciation: 'pay-ras-MOSS',
     strongs: 'G3986',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'trial, testing — sometimes temptation',
     semanticRange: [
@@ -1497,6 +1552,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'peirazō',
     pronunciation: 'pay-RAH-zoh',
     strongs: 'G3985',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to test, to tempt, to put to the proof',
     semanticRange: [
@@ -1520,6 +1576,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'phōs',
     pronunciation: 'fohs',
     strongs: 'G5457',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'light',
     semanticRange: [
@@ -1543,6 +1600,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'pistis',
     pronunciation: 'PIS-tiss',
     strongs: 'G4102',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'faith, trust, faithfulness',
     semanticRange: [
@@ -1566,6 +1624,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'philia',
     pronunciation: 'fih-LEE-ah',
     strongs: 'G5373',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'friendship, affectionate alliance',
     semanticRange: [
@@ -1588,6 +1647,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'planaō',
     pronunciation: 'plan-AH-oh',
     strongs: 'G4105',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to lead astray, to wander',
     semanticRange: [
@@ -1609,6 +1669,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'plousios',
     pronunciation: 'PLOO-see-oss',
     strongs: 'G4145',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'rich, wealthy',
     semanticRange: [
@@ -1631,6 +1692,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'poiētēs',
     pronunciation: 'poy-ay-TACE',
     strongs: 'G4163',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'a doer, a maker',
     semanticRange: [
@@ -1653,6 +1715,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'pneuma',
     pronunciation: 'puh-NEW-mah',
     strongs: 'G4151',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'spirit, breath, wind',
     semanticRange: [
@@ -1677,6 +1740,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'polemos',
     pronunciation: 'POL-eh-moss',
     strongs: 'G4171',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'war, armed conflict',
     semanticRange: [
@@ -1720,6 +1784,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'prophētēs',
     pronunciation: 'pro-FAY-tace',
     strongs: 'G4396',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'a prophet, one who speaks for God',
     semanticRange: [
@@ -1741,6 +1806,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'proseuchomai',
     pronunciation: 'pros-YOO-khom-ai',
     strongs: 'G4336',
+    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to pray, to address God',
     semanticRange: [
@@ -1763,6 +1829,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'prosōpolēmpsia',
     pronunciation: 'pros-oh-poh-LAMP-see-ah',
     strongs: 'G4382',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'favoritism, partiality',
     semanticRange: [
@@ -1806,6 +1873,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'ptōchos',
     pronunciation: 'p-toh-KHOSS',
     strongs: 'G4434',
+    notesScope: ['james'],
     pos: 'Adjective / Noun',
     basicGloss: 'destitute, beggarly poor',
     semanticRange: [
@@ -1828,6 +1896,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'pur',
     pronunciation: 'poor',
     strongs: 'G4442',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'fire',
     semanticRange: [
@@ -1851,6 +1920,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'sophia',
     pronunciation: 'soh-FEE-ah',
     strongs: 'G4678',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'wisdom — skill in living well before God',
     semanticRange: [
@@ -1874,6 +1944,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'sōma',
     pronunciation: 'SO-mah',
     strongs: 'G4983',
+    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'body — the physical person',
     semanticRange: [
@@ -1918,6 +1989,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'synagōgē',
     pronunciation: 'soo-nah-go-GAY',
     strongs: 'G4864',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'a gathering, an assembly, a synagogue',
     semanticRange: [
@@ -1939,6 +2011,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'tapeinos',
     pronunciation: 'tap-eh-NOSS',
     strongs: 'G5011',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'low in station, humble',
     semanticRange: [
@@ -1961,6 +2034,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'teleios',
     pronunciation: 'TEH-lay-oss',
     strongs: 'G5046',
+    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'mature, complete, having reached its goal',
     semanticRange: [
@@ -1984,6 +2058,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'thanatos',
     pronunciation: 'THAH-na-toss',
     strongs: 'G2288',
+    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'death — physical and/or spiritual',
     semanticRange: [
@@ -2007,6 +2082,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'thrēskeia',
     pronunciation: 'thray-SKAY-ah',
     strongs: 'G2356',
+    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'religious observance, the outward forms of devotion',
     semanticRange: [
@@ -2216,6 +2292,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'desmos',
     pronunciation: 'des-MOSS',
     strongs: 'G1199',
+    notesScope: ['philippians'],
     pos: 'Noun (masc.)',
     basicGloss: 'a bond, fetter, imprisonment',
     semanticRange: [
