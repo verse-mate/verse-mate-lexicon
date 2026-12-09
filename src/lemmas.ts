@@ -2165,7 +2165,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'χάρις', translit: 'charis', note: 'grace — same χαρ- root (gift / joy / favor)' },
     ],
     notes:
-      'Philippians is the χαίρω letter — Paul uses it 9× from a Roman prison cell, including the famous "rejoice in the Lord always; again I say, rejoice" (4:4). The verb is imperative twice in that verse; joy is commanded, not summoned by mood.',
+      'To rejoice, to be glad. It is also the everyday greeting χαῖρε, "greetings" (Mt 28:9; Lk 1:28). Paul can give it as a command (Phil 4:4; 1 Thess 5:16): joy as a response to the Lord, not only a mood.',
   },
   chara: {
     lemma: 'χαρά',
@@ -2701,7 +2701,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'νοῦς', translit: 'nous', note: 'mind — adjacent faculty' },
     ],
     notes:
-      'Philippians runs on φρονέω — Paul uses it 10× across 4 chapters, more than any other letter. The whole letter is a campaign to shape the believers\' φρονεῖν — the disposition of mind that follows Christ\'s self-emptying (2:5: τοῦτο φρονεῖτε ἐν ὑμῖν ὃ καὶ ἐν Χριστῷ Ἰησοῦ).',
+      'To think, to be minded, to set one\'s mind on: a settled disposition and the way of life that follows from it, not a passing thought (Rom 8:5; Col 3:2). Paul uses it more in Philippians than in any other letter.',
   },
   prokope: {
     lemma: 'προκοπή',

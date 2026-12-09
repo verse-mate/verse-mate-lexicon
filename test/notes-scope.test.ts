@@ -21,18 +21,30 @@ describe('hand notes read the same in every book', () => {
   test('no hand note is written as commentary on one passage', () => {
     const bareVerse = /\bvv?\.?\s*\d|\bverses?\s+\d/i;
     const book = /\b(Gen|Genesis|Phil|Philippians|James|Jas)\b/;
-    const deictic = /^Here\b|\bthis (verse|passage|letter|chapter)\b/i;
+    const deictic = /^Here\b|\bthis (verse|passage|letter|chapter)\b|\bthe (whole )?letter\b/i;
     const passageBound = Object.entries(LEXICON)
-      .filter(([, e]) => e.notes && !e.notesScope)
       .filter(([, e]) => deictic.test(e.notes ?? '') || (bareVerse.test(e.notes ?? '') && !book.test(e.notes ?? '')))
       .map(([k]) => k);
     expect(passageBound).toEqual([]);
+  });
+
+  test('only reviewed notes name the letters the hand entries were written for', () => {
+    const reviewed = [
+      'apologia', 'chairo', 'chalinagogeo', 'dipsuchos', 'epigeios', 'hagnos', 'hemera', 'hupakoe', 'morphe',
+      'onoma', 'parousia', 'phroneo', 'prokope', 'proseuche', 'shalom', 'tapeinophrosune', 'teleios',
+    ];
+    const naming = Object.entries(LEXICON)
+      .filter(([, e]) => /\b(James|Jas|Philippians|Phil)\b/.test(e.notes ?? ''))
+      .map(([k]) => k)
+      .sort();
+    expect(naming).toEqual(reviewed);
   });
 
   test('the James reading of a word comes as its in-this-verse gloss', async () => {
     for (const lite of [false, true]) {
       const james = await loadAlignmentFor(JAMES, 1, { lite });
       const adelphoi = james?.verses['2']?.find((t) => t.contextual && t.lemma === 'adelphos');
+      expect(adelphoi?.contextual).toBeTruthy();
       expect(adelphoi?.contextual).toBe((contextual as Record<string, string>)['james:1:2:adelphos']);
     }
   });
