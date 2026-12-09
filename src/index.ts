@@ -547,14 +547,11 @@ export async function loadAlignmentFor(
         }
       }
       const k = `${slug}:${raw.chapter}:${verseStr}:${t.lemma}`;
-      // Re-point the lemma the renderer resolves the DEFINITION from to the
-      // Strong's-correct slug (homograph disambiguation — see strongsToSlug).
-      // Contextual glosses stay keyed on the original lemma; only which
-      // lexicon entry the popover shows changes. Falls back to the original
-      // slug when the token has no Strong's or no distinct entry maps to it
-      // (the overwhelmingly common non-homograph case:
-      // strongsToSlug[token.strongs] === t.lemma, so this is a no-op).
-      const effLemma = (normStrongs && strongsToSlug[normStrongs]) || t.lemma;
+      const ownHandEntry = (HAND_LEXICON as Record<string, LexEntry | undefined>)[t.lemma];
+      const effLemma =
+        ownHandEntry && normStrongs && normalizeStrongs(ownHandEntry.strongs) === normStrongs
+          ? t.lemma
+          : (normStrongs && strongsToSlug[normStrongs]) || t.lemma;
       // Both slugs matter on the lite path: `effLemma` is what the popover resolves a definition from,
       // and `t.lemma` is what the underline matcher and contextual glosses stay keyed on.
       if (usedSlugs) {

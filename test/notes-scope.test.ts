@@ -62,6 +62,17 @@ describe('hand notes read the same in every book', () => {
   });
 });
 
+describe('a word with a hand-curated entry opens that entry', () => {
+  test('love in Leviticus 19:18 opens ahav, the entry its gloss was written for', async () => {
+    for (const lite of [false, true]) {
+      const leviticus = await loadAlignmentFor(3, 19, { lite });
+      const love = leviticus?.verses['18']?.find((t) => t.contextual);
+      expect(love?.lemma).toBe('ahav');
+      expect(leviticus?.lexicon.ahav?.notes).toBe(LEXICON.ahav.notes);
+    }
+  });
+});
+
 describe('a scoped note stays in its books', () => {
   const scoped: LexEntry = { ...LEXICON.peirasmos, notes: 'scoped', notesScope: ['james'] };
 

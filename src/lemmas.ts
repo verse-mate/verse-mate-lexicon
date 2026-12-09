@@ -35,7 +35,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φιλαδελφία', translit: 'philadelphia', note: 'brotherly love — affection within the community' },
     ],
     notes:
-      'The family word for fellow believers. In the NT, ἀδελφοί marks the hearers as covenant kin, members of one household under one Father, not a generic readership.',
+      'Brother, a male sibling (Mk 6:3), and by extension a fellow member of one people or community. In the NT it is the usual family word for fellow believers, members of one household under one Father (Mt 23:8).',
   },
   agapao: {
     lemma: 'ἀγαπάω',
@@ -80,7 +80,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'παρακαλέω', translit: 'parakaleō', note: 'to call alongside, exhort, urge' },
     ],
     notes:
-      'The ordinary verb for asking, from a request between people to prayer to God. What the word cannot decide on its own is the heart behind the request.',
+      'The ordinary verb for asking, from a request between people (Mt 5:42) to prayer to God (Mt 7:7).',
   },
   akatastasia: {
     lemma: 'ἀκαταστασία',
@@ -210,7 +210,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀρραβών', translit: 'arrabōn', note: 'down-payment, pledge — same logic in Pauline usage (2 Cor 1:22)' },
     ],
     notes:
-      'Firstfruits. The firstfruits offering both gave God the best of the harvest and pledged that the rest belonged to him. The NT uses it of Christ\'s resurrection as the first of many (1 Cor 15:20) and of the Spirit as the down payment of what is coming (Rom 8:23).',
+      'Firstfruits. The firstfruits offering both gave God the best of the harvest and pledged that the rest belonged to him. The NT uses it of Christ\'s resurrection as the first of many (1 Cor 15:20) and of believers who have the firstfruits of the Spirit, the first share of what is coming (Rom 8:23).',
   },
   aspilos: {
     lemma: 'ἄσπιλος',
@@ -232,7 +232,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καθαρός', translit: 'katharos', note: 'pure, clean — the broader cultic field' },
     ],
     notes:
-      'Unstained, without blemish. Sacrificial vocabulary: the lamb without spot (1 Pet 1:19). The NT carries it into the believer\'s life, kept unstained for the day of Christ (1 Tim 6:14; 2 Pet 3:14).',
+      'Unstained, without spot. In 1 Pet 1:19 it stands beside ἄμωμος, the LXX\'s word for an unblemished sacrifice, of Christ the lamb. The NT also uses it of a commandment or a life kept unstained (1 Tim 6:14; 2 Pet 3:14).',
   },
   astheneo: {
     lemma: 'ἀσθενέω',
@@ -319,7 +319,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'εὐχαριστέω', translit: 'eucharisteō', note: 'verb — to give thanks (cf. Eucharist)' },
     ],
     notes:
-      'Grace: favor freely given, not earned. χάρις is not an abstract attitude but concrete divine giving, the gift and the goodwill behind it together. Paul builds his gospel on it (Eph 2:8).',
+      'Grace, favor; also graciousness and thanks (Lk 17:9). Its central NT sense is favor freely given, the gift and the goodwill behind it together, on which Paul builds his gospel (Eph 2:8). It can also be favor someone enjoys, as Jesus grew in χάρις with God and people (Lk 2:52).',
   },
   chrusodaktulios: {
     lemma: 'χρυσοδακτύλιος',
@@ -447,7 +447,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δικαίωμα', translit: 'dikaiōma', note: 'a righteous decree or act' },
     ],
     notes:
-      'To declare righteous, to vindicate. Paul (Rom 3–4) uses δικαιόω forensically of God declaring sinners righteous by faith. The same verb can also describe a person or a claim being shown to be in the right (Lk 7:35).',
+      'To declare righteous, to vindicate. Paul (Rom 3–4) uses δικαιόω of God declaring sinners righteous by faith; some traditions read it as also making righteous. The same verb can describe a person or a claim being shown to be in the right (Lk 7:35).',
   },
   dikaiosune: {
     lemma: 'δικαιοσύνη',
@@ -624,7 +624,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐλευθερόω', translit: 'eleutheroō', note: 'verb — to set free' },
     ],
     notes:
-      'Freedom, liberty. In the NT it is not freedom from God\'s claim but freedom for him: release from sin\'s slavery into a life freely given (Gal 5:1, 13).',
+      'Freedom, liberty. The NT uses it of freedom from the yoke of slavery (Gal 5:1), a freedom given for serving one another in love, not for indulging the flesh (Gal 5:13).',
   },
   elaion: {
     lemma: 'ἔλαιον',
@@ -710,7 +710,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐντέλλομαι', translit: 'entellomai', note: 'verb — to command, give orders' },
     ],
     notes:
-      'A commandment, an order. In the NT the ἐντολαί of the Torah are not a checklist of separable rules but one moral architecture of a single covenant, summed up in love of God and neighbor (Mt 22:36–40).',
+      'A commandment, an order. Jesus sums up the commandments of the Torah in love of God and love of neighbor (Mt 22:36–40).',
   },
   epigeios: {
     lemma: 'ἐπίγειος',
@@ -776,7 +776,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πίστις', translit: 'pistis', note: 'paired in Jas 2 — faith demonstrated by works' },
     ],
     notes:
-      'Work, deed, action. The NT uses it both of merit-earning works that cannot be the ground of acceptance (Eph 2:9) and of the good works that faith produces (Eph 2:10).',
+      'Work, deed, action. Paul sets works against grace as the ground of salvation (Eph 2:9) and speaks of the good works believers are created for (Eph 2:10).',
   },
   eritheia: {
     lemma: 'ἐριθεία',
@@ -786,7 +786,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     pos: 'Noun (fem.)',
     basicGloss: 'selfish ambition, partisan rivalry',
     semanticRange: [
-      'paid labor, mercenary work (Aristotle\'s original sense)',
+      'self-seeking, canvassing for office (Aristotle, Politics); from ἔριθος, a hired worker',
       'partisan / factional ambition (Pauline usage)',
       'self-serving rivalry within a community',
     ],
@@ -902,7 +902,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λαλιά', translit: 'lalia', note: 'speech, the act of speaking' },
     ],
     notes:
-      'Tongue, and by extension a language. As an organ it stands for speech, small and disproportionate in power. What comes out of it reveals the heart behind it: compare Mt 12:34, where the mouth speaks out of what fills the heart.',
+      'Tongue, and by extension a language (Acts 2:4). As an organ it stands for speech. What comes out of it reveals the heart behind it: compare Mt 12:34, where the mouth speaks out of what fills the heart.',
   },
   hagnos: {
     lemma: 'ἁγνός',
@@ -924,7 +924,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καθαρός', translit: 'katharos', note: 'pure, clean' },
     ],
     notes:
-      'Pure, holy, undefiled. The word has a cultic edge: fit to come into God\'s presence, not merely well-mannered (1 Jn 3:3; Phil 4:8).',
+      'Pure, holy, undefiled. The word has a cultic edge: fit to come into God\'s presence (1 Jn 3:3; Phil 4:8).',
   },
   hamartia: {
     lemma: 'ἁμαρτία',
@@ -969,7 +969,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δίψυχος', translit: 'dipsuchos', note: 'antonym in James — two-souled, divided' },
     ],
     notes:
-      'Singly, without reservation. Translators split between "generously" and "singly, without reservation". The root ἁπλοῦς means "single, undivided".',
+      'Singly, without reservation. Translators split between "generously" and "singly". The root ἁπλοῦς means "single, undivided".',
   },
   hedone: {
     lemma: 'ἡδονή',
@@ -1074,7 +1074,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὄψιμος', translit: 'opsimos', note: 'late rain (Mar–Apr; before harvest)' },
     ],
     notes:
-      'Rain. In the land of the Bible, agriculture depended on the early and the late rains. The prophets heard rain as covenant blessing, withheld for covenant breach (Deut 11:14; Joel 2:23).',
+      'Rain. In the land of the Bible, agriculture depended on the early and the late rains. Scripture hears rain as covenant blessing, withheld for covenant breach (Deut 11:14; Joel 2:23).',
   },
   hupomone: {
     lemma: 'ὑπομονή',
@@ -1118,7 +1118,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀντιτάσσω', translit: 'antitassō', note: 'antonym — to oppose, range against' },
     ],
     notes:
-      'To place under, to submit. First a military word for putting troops in order under a commander; in the middle voice it is the NT\'s usual word for willing submission (Rom 13:1; Eph 5:21).',
+      'To place under, to subject; in the middle voice, to submit oneself. It is the NT\'s usual word for willing submission (Rom 13:1; Eph 5:21).',
   },
   iaomai: {
     lemma: 'ἰάομαι',
@@ -1139,7 +1139,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'σῴζω', translit: 'sōzō', note: 'to save, to deliver — overlaps with healing in the Gospels' },
     ],
     notes:
-      'To heal, to restore to wholeness. The verb is broader than physical cure: it is used of bodies (Lk 6:19), of hearts and sins (Mt 13:15; 1 Pet 2:24), and of restored relationship.',
+      'To heal, to restore. Used of bodies (Lk 6:19) and, figuratively, of hearts and sins (Mt 13:15; 1 Pet 2:24).',
   },
   karpos: {
     lemma: 'καρπός',
@@ -1294,7 +1294,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λαλιά', translit: 'lalia', note: 'speech, talk — informal' },
     ],
     notes:
-      'Word, message, account, reason. In the NT it is rarely abstract reason: most often it is the announced message of God, the gospel (Acts 4:31; 1 Thess 2:13), and in John the Word who became flesh (Jn 1:1, 14).',
+      'Word, saying, message, account, reason. In the NT it is often the announced message of God, the gospel (Acts 4:31; 1 Thess 2:13), and in John the Word who became flesh (Jn 1:1, 14).',
   },
   makrothumia: {
     lemma: 'μακροθυμία',
@@ -1403,7 +1403,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ναί', translit: 'nai', note: 'yes — what James commends in place of an oath (5:12)' },
     ],
     notes:
-      'To swear, to take an oath. First-century practice graded oaths elaborately (the Mishnah tractate Shevuot records such a system), often to evade commitment. Jesus calls for a yes that needs no oath (Mt 5:33–37).',
+      'To swear, to take an oath. Jesus faults oath distinctions that let people evade what they swore (Mt 23:16–22) and calls for a yes that needs no oath (Mt 5:33–37).',
   },
   orge: {
     lemma: 'ὀργή',
@@ -1624,7 +1624,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πτωχός', translit: 'ptōchos', note: 'antonym — destitute, beggar-poor' },
     ],
     notes:
-      'Rich, wealthy. The LXX prophets often use "the rich" as a moral category, those who trust in their wealth and exploit the poor, not just a bank balance. The NT also uses the word of God, rich in mercy (Eph 2:4).',
+      'Rich, wealthy. Scripture often treats the rich as a moral category, those who trust in their wealth and exploit the poor (Mic 6:12; Lk 6:24). The NT also uses the word of God, rich in mercy (Eph 2:4).',
   },
   poietes: {
     lemma: 'ποιητής',
@@ -1777,7 +1777,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λαμβάνω', translit: 'lambanō', note: 'to receive — second element' },
     ],
     notes:
-      'Favoritism, partiality. A Christian Greek coinage from a Hebrew idiom (לֹא תִּשָּׂא פָנִים, "to lift the face"). God is no respecter of faces (Rom 2:11; Eph 6:9; Col 3:25).',
+      'Favoritism, partiality. A Christian Greek coinage from a Hebrew idiom (נָשָׂא פָנִים, "to lift the face", that is, to show partiality). God is no respecter of faces (Rom 2:11; Eph 6:9; Col 3:25).',
   },
   psuchikos: {
     lemma: 'ψυχικός',
@@ -1844,7 +1844,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'γέεννα', translit: 'geenna', note: 'Gehenna — the place James names as the tongue\'s fuel-source' },
     ],
     notes:
-      'Fire. A biblical image of judgment (Mt 3:12), of God\'s presence (Ex 3:2), and of what spreads beyond control.',
+      'Fire. A biblical image of judgment (Mt 3:12), of God\'s presence (Ex 3:2), and of testing that shows what a work is made of (1 Cor 3:13).',
   },
   sophia: {
     lemma: 'σοφία',
@@ -1867,7 +1867,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'σύνεσις', translit: 'synesis', note: 'understanding, insight — the capacity to bring things together' },
     ],
     notes:
-      'Wisdom: skill in living well before God. The biblical sense follows the LXX and Proverbs more than Greek philosophy: practical, fear-of-God wisdom (Prov 9:10), not speculation.',
+      'Wisdom. In Greek it ranges from practical skill to philosophical understanding (Acts 7:22; 1 Cor 1:22). Much biblical usage follows the LXX and Proverbs: skill in living well that begins with the fear of God (Prov 9:10).',
   },
   soma: {
     lemma: 'σῶμα',
@@ -1954,7 +1954,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ταπείνωσις', translit: 'tapeinōsis', note: 'humiliation, low estate (Jas 1:10 — pair to ταπεινός in v9)' },
     ],
     notes:
-      'Low in station, humble. In Greco-Roman moral usage ταπεινός was an insult ("base, mean-spirited"). The LXX inverted it: God lifts the lowly (Lk 1:52).',
+      'Low in station, humble. In Greek moral usage ταπεινός often meant "base, mean-spirited". Biblical usage turns it to praise: God lifts the lowly (Lk 1:52).',
   },
   teleios: {
     lemma: 'τέλειος',
@@ -1977,7 +1977,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὁλόκληρος', translit: 'holoklēros', note: 'paired in v4 — whole in every part' },
     ],
     notes:
-      'Complete, mature: having arrived at what one is for. Modern English "perfect" implies flawlessness; τέλειος is about reaching the goal, not being without fault (1 Cor 14:20; Phil 3:15).',
+      'Complete, mature: having arrived at what one is for (1 Cor 14:20; Phil 3:15). English "perfect" can suggest flawlessness, but the word\'s centre is reaching the goal. In Mt 5:48 it names the Father\'s own completeness, which the disciples are to reflect.',
   },
   thanatos: {
     lemma: 'θάνατος',
