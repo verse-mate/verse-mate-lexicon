@@ -35,7 +35,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φιλαδελφία', translit: 'philadelphia', note: 'brotherly love — affection within the community' },
     ],
     notes:
-      'Brother, a male sibling (Mk 6:3), and by extension a fellow member of one people or community. In the NT it is the usual family word for fellow believers, members of one household under one Father (Mt 23:8).',
+      'Brother, a male sibling (Mt 4:18), and by extension a fellow member of one people or community. In the NT it is the usual family word for fellow believers, members of one household under one Father (Mt 23:8).',
   },
   agapao: {
     lemma: 'ἀγαπάω',
@@ -232,7 +232,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καθαρός', translit: 'katharos', note: 'pure, clean — the broader cultic field' },
     ],
     notes:
-      'Unstained, without spot. In 1 Pet 1:19 it stands beside ἄμωμος, the LXX\'s word for an unblemished sacrifice, of Christ the lamb. The NT also uses it of a commandment or a life kept unstained (1 Tim 6:14; 2 Pet 3:14).',
+      'Unstained, without spot. In 1 Pet 1:19 it stands beside ἄμωμος, the LXX\'s word for an unblemished sacrifice, describing Christ as a lamb without blemish or spot. The NT also uses it of a commandment or a life kept unstained (1 Tim 6:14; 2 Pet 3:14).',
   },
   astheneo: {
     lemma: 'ἀσθενέω',
@@ -924,7 +924,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καθαρός', translit: 'katharos', note: 'pure, clean' },
     ],
     notes:
-      'Pure, holy, undefiled. The word has a cultic edge: fit to come into God\'s presence (1 Jn 3:3; Phil 4:8).',
+      'Pure, holy, undefiled. In Greek and in the LXX it can describe ritual purity; in the NT it is moral purity (1 Jn 3:3; Phil 4:8).',
   },
   hamartia: {
     lemma: 'ἁμαρτία',
@@ -1624,7 +1624,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πτωχός', translit: 'ptōchos', note: 'antonym — destitute, beggar-poor' },
     ],
     notes:
-      'Rich, wealthy. Scripture often treats the rich as a moral category, those who trust in their wealth and exploit the poor (Mic 6:12; Lk 6:24). The NT also uses the word of God, rich in mercy (Eph 2:4).',
+      'Rich, wealthy. Scripture often treats the rich as a moral category, those who put their hope in wealth (1 Tim 6:17) or do violence to others (Mic 6:12). The NT also uses the word of God, rich in mercy (Eph 2:4).',
   },
   poietes: {
     lemma: 'ποιητής',
@@ -1954,7 +1954,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ταπείνωσις', translit: 'tapeinōsis', note: 'humiliation, low estate (Jas 1:10 — pair to ταπεινός in v9)' },
     ],
     notes:
-      'Low in station, humble. In Greek moral usage ταπεινός often meant "base, mean-spirited". Biblical usage turns it to praise: God lifts the lowly (Lk 1:52).',
+      'Low in station, humble. In Greek moral usage ταπεινός often meant "base, mean-spirited". Biblical usage turns it to praise: Jesus calls himself lowly in heart (Mt 11:29), and God lifts the lowly (Lk 1:52).',
   },
   teleios: {
     lemma: 'τέλειος',
@@ -1977,7 +1977,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὁλόκληρος', translit: 'holoklēros', note: 'paired in v4 — whole in every part' },
     ],
     notes:
-      'Complete, mature: having arrived at what one is for (1 Cor 14:20; Phil 3:15). English "perfect" can suggest flawlessness, but the word\'s centre is reaching the goal. In Mt 5:48 it names the Father\'s own completeness, which the disciples are to reflect.',
+      'Complete, mature: having arrived at what one is for (1 Cor 14:20; Phil 3:15). English "perfect" can suggest flawlessness, but the word\'s center is reaching the goal. In Mt 5:48 it names the Father\'s own completeness, which the disciples are to reflect.',
   },
   thanatos: {
     lemma: 'θάνατος',
@@ -2165,7 +2165,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'χάρις', translit: 'charis', note: 'grace — same χαρ- root (gift / joy / favor)' },
     ],
     notes:
-      'To rejoice, to be glad. It is also the everyday greeting χαῖρε, "greetings" (Mt 28:9; Lk 1:28). Paul can give it as a command (Phil 4:4; 1 Thess 5:16): joy as a response to the Lord, not only a mood.',
+      'To rejoice, to be glad. It is also the everyday greeting χαῖρε, "greetings" (Lk 1:28; plural in Mt 28:9). Paul can give it as a command (Phil 4:4; 1 Thess 5:16): joy as a response to the Lord, not only a mood.',
   },
   chara: {
     lemma: 'χαρά',
@@ -2701,7 +2701,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'νοῦς', translit: 'nous', note: 'mind — adjacent faculty' },
     ],
     notes:
-      'To think, to be minded, to set one\'s mind on: a settled disposition and the way of life that follows from it, not a passing thought (Rom 8:5; Col 3:2). Paul uses it more in Philippians than in any other letter.',
+      'To think, to be minded, to set one\'s mind on. It can be ordinary thinking (1 Cor 13:11), and often a settled disposition with the way of life that follows from it (Rom 8:5; Col 3:2). Paul uses it more in Philippians than in any other letter.',
   },
   prokope: {
     lemma: 'προκοπή',

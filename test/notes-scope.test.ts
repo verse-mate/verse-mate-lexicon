@@ -1,6 +1,13 @@
 import { describe, expect, test } from 'bun:test';
 import contextual from '../src/generated/_contextual.json';
-import { BOOK_SLUGS, entryForBook, loadAlignmentFor, lookupLemma } from '../src/index';
+import {
+  BOOK_SLUGS,
+  entryForBook,
+  loadAlignmentFor,
+  loadVerseGlosses,
+  lookupLemma,
+  strongsGlossKey,
+} from '../src/index';
 import { LEXICON } from '../src/lemmas';
 import type { LexEntry } from '../src/types';
 
@@ -63,13 +70,31 @@ describe('hand notes read the same in every book', () => {
 });
 
 describe('a word with a hand-curated entry opens that entry', () => {
-  test('love in Leviticus 19:18 opens ahav, the entry its gloss was written for', async () => {
+  test.each([
+    [3, 19, '18', 'love', 'ahav'],
+    [59, 5, '12', 'swear', 'omnyo'],
+    [59, 5, '16', 'confess', 'exomologeo'],
+  ])('book %i chapter %i verse %s: %s opens %s', async (book, chapter, verse, surface, slug) => {
     for (const lite of [false, true]) {
-      const leviticus = await loadAlignmentFor(3, 19, { lite });
-      const love = leviticus?.verses['18']?.find((t) => t.contextual);
-      expect(love?.lemma).toBe('ahav');
-      expect(leviticus?.lexicon.ahav?.notes).toBe(LEXICON.ahav.notes);
+      const alignment = await loadAlignmentFor(book, chapter, { lite });
+      const word = alignment?.verses[verse]?.find((t) => [t.surface].flat().some((s) => s.includes(surface)));
+      expect(word?.lemma).toBe(slug);
+      expect(alignment?.lexicon[slug]?.notes).toBe(LEXICON[slug].notes);
     }
+  });
+});
+
+describe('glosses by verse and Strong\'s number, for translations tagged by Strong\'s', () => {
+  test('James 1:2 carries the adelphos gloss under its Strong\'s number', async () => {
+    const glosses = await loadVerseGlosses(JAMES, 1);
+    expect(glosses[2]?.[strongsGlossKey('G80') ?? '']).toBe(
+      (contextual as Record<string, string>)['james:1:2:adelphos'],
+    );
+    expect(glosses[2]?.[strongsGlossKey('G80') ?? '']).toBeTruthy();
+  });
+
+  test('a chapter with no glosses gives none', async () => {
+    expect(await loadVerseGlosses(LUKE, 11)).toEqual({});
   });
 });
 
