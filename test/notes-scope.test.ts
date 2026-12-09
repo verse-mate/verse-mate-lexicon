@@ -77,7 +77,7 @@ describe('a word with a hand-curated entry opens that entry', () => {
   ])('book %i chapter %i verse %s: %s opens %s', async (book, chapter, verse, surface, slug) => {
     for (const lite of [false, true]) {
       const alignment = await loadAlignmentFor(book, chapter, { lite });
-      const word = alignment?.verses[verse]?.find((t) => [t.surface].flat().some((s) => s.includes(surface)));
+      const word = alignment?.verses[verse]?.find((t) => [t.surface].flat().some((s) => s.toLowerCase() === surface));
       expect(word?.lemma).toBe(slug);
       expect(alignment?.lexicon[slug]?.notes).toBe(LEXICON[slug].notes);
     }

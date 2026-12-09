@@ -644,12 +644,15 @@ export function loadVerseGlosses(bookId: number, chapter: number): Promise<Verse
   const key = `${slug}-${chapter}`;
   let cached = verseGlossesCache.get(key);
   if (!cached) {
-    cached = Promise.all([loader(), loadContextual()]).then(([chapterMod, contextual]) => {
+    const prefix = `${slug}:${chapter}:`;
+    cached = loadContextual().then(async (contextual) => {
+      if (!Object.keys(contextual).some((k) => k.startsWith(prefix))) return {};
+      const chapterMod = await loader();
       const raw: GeneratedAlignment = chapterMod.default;
       const glosses: Record<number, Record<string, string>> = {};
       for (const [verse, tokens] of Object.entries(raw.verses)) {
         for (const t of tokens) {
-          const gloss = contextual[`${slug}:${chapter}:${verse}:${t.lemma}`];
+          const gloss = contextual[`${prefix}${verse}:${t.lemma}`];
           const strongs = normalizeStrongs(t.strongs);
           if (!gloss || !strongs) continue;
           glosses[Number(verse)] ??= {};
@@ -659,6 +662,7 @@ export function loadVerseGlosses(bookId: number, chapter: number): Promise<Verse
       return glosses;
     });
     verseGlossesCache.set(key, cached);
+    cached.catch(() => verseGlossesCache.delete(key));
   }
   return cached;
 }
