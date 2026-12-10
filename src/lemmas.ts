@@ -20,7 +20,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'adelphos',
     pronunciation: 'ah-del-FOSS',
     strongs: 'G80',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'brother, fellow believer',
     semanticRange: [
@@ -36,7 +35,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φιλαδελφία', translit: 'philadelphia', note: 'brotherly love — affection within the community' },
     ],
     notes:
-      'James addresses ἀδελφοί ~15× across five chapters — the densest pastoral address in the NT. The family vocabulary marks his audience as covenant kin, not a generic readership.',
+      'Brother, a male sibling (Mt 4:18), and by extension a fellow member of one people or community. In the NT it is the usual family word for fellow believers, members of one household under one Father (Mt 23:8).',
   },
   agapao: {
     lemma: 'ἀγαπάω',
@@ -66,7 +65,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'aiteō',
     pronunciation: 'ai-TEH-oh',
     strongs: 'G154',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to ask, request, beg',
     semanticRange: [
@@ -82,14 +80,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'παρακαλέω', translit: 'parakaleō', note: 'to call alongside, exhort, urge' },
     ],
     notes:
-      'James 4:2–3 picks up the asking-wisdom theme of 1:5–8 and exposes its abuse: people don\'t have because they don\'t αἰτέω, or they αἰτέω with wrong motives. Asking is not the problem; what the heart is asking for is.',
+      'The ordinary verb for asking, from a request between people (Mt 5:42) to prayer to God (Mt 7:7).',
   },
   akatastasia: {
     lemma: 'ἀκαταστασία',
     translit: 'akatastasia',
     pronunciation: 'ah-kat-as-tas-EE-ah',
     strongs: 'G181',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'disorder, instability, anarchy',
     semanticRange: [
@@ -105,14 +102,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'εἰρήνη', translit: 'eirēnē', note: 'antonym — peace, ordered wholeness' },
     ],
     notes:
-      'James 3:16 pairs ἀκαταστασία with "every vile practice" — the chaos that follows from earthly wisdom. The cosmos vocabulary is deliberate: rivalry inside the assembly is not just bad manners, it is anti-creation.',
+      'Disorder or instability, the opposite of settled order. It can describe civil unrest and upheaval (Lk 21:9) as well as disorder inside a community (1 Cor 14:33; 2 Cor 12:20).',
   },
   akroates: {
     lemma: 'ἀκροατής',
     translit: 'akroatēs',
     pronunciation: 'ak-roh-ah-TACE',
     strongs: 'G202',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'a hearer, one who listens',
     semanticRange: [
@@ -128,14 +124,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀκοή', translit: 'akoē', note: 'noun — hearing, the act of listening, a report' },
     ],
     notes:
-      'ἀκροατής was the technical term for a lecture-attender in Greek philosophical schools — paid to listen but not enrolled. James turns the cultural caricature against the church.',
+      'A hearer, one who listens. In Greek it also named the auditor or pupil of a teacher. Paul uses it of those who hear the law without doing it (Rom 2:13).',
   },
   aleipho: {
     lemma: 'ἀλείφω',
     translit: 'aleiphō',
     pronunciation: 'ah-LAY-fo',
     strongs: 'G218',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to anoint with oil',
     semanticRange: [
@@ -151,14 +146,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'μύρον', translit: 'myron', note: 'fragrant ointment, perfume' },
     ],
     notes:
-      'James uses ἀλείφω rather than χρίω in 5:14 — pastoral/medicinal, not coronation. Olive oil in the first century was both medicine and sign; the anointing is a sacramental act of prayer, not a magical formula.',
+      'To anoint with oil, the everyday word for oiling the body, used of grooming, hospitality and the care of the sick or the dead (Mk 6:13; 16:1; Lk 7:46). It differs from χρίω, which carries the sense of anointing to an office.',
   },
   anothen: {
     lemma: 'ἄνωθεν',
     translit: 'anōthen',
     pronunciation: 'AH-no-then',
     strongs: 'G509',
-    notesScope: ['james'],
     pos: 'Adverb',
     basicGloss: 'from above, from the beginning, anew',
     semanticRange: [
@@ -173,7 +167,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'κατωτέρω', translit: 'katōterō', note: 'antonym — below, lower' },
     ],
     notes:
-      'James 1:17 ("every good gift is from above"), 3:15, and 3:17 form a thread — ἄνωθεν is James\'s adverb for what comes from God\'s side of reality. The same word Jesus uses to Nicodemus (Jn 3:3): born ἄνωθεν.',
+      '"From above", and by extension "from the beginning" or "again". In John it describes what comes from God\'s side of reality: Jesus tells Nicodemus he must be born ἄνωθεν (Jn 3:3), and the one who comes ἄνωθεν is above all (Jn 3:31).',
   },
   antitasso: {
     lemma: 'ἀντιτάσσω',
@@ -194,14 +188,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὑποτάσσω', translit: 'hypotassō', note: 'antonym in Jas 4:6–7 — to submit, place under' },
     ],
     notes:
-      'Military metaphor: God ranges himself in battle array against the proud. Jas 4:6 is a LXX quotation of Prov 3:34 — God\'s opposition is not affective but structural, the architecture of how grace flows.',
+      'To oppose, to range oneself against: first a military word for drawing up in battle array against an enemy. Used of God opposing the proud (Prov 3:34 LXX, quoted in 1 Pet 5:5) and of people resisting authority or the gospel (Rom 13:2; Acts 18:6).',
   },
   aparche: {
     lemma: 'ἀπαρχή',
     translit: 'aparchē',
     pronunciation: 'ap-ar-KHAY',
     strongs: 'G536',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'firstfruits, the first portion offered to God',
     semanticRange: [
@@ -217,14 +210,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀρραβών', translit: 'arrabōn', note: 'down-payment, pledge — same logic in Pauline usage (2 Cor 1:22)' },
     ],
     notes:
-      'LXX-soaked term. The firstfruits offering both gave God the best and pledged that the rest of the harvest belonged to him. James calls believers an ἀπαρχή of the new creation — pledge of the whole renewed cosmos.',
+      'Firstfruits. The firstfruits offering both gave God the best of the harvest and pledged that the rest belonged to him. The NT uses it of Christ\'s resurrection as the first of many (1 Cor 15:20) and of believers who have the firstfruits of the Spirit, the first share of what is coming (Rom 8:23).',
   },
   aspilos: {
     lemma: 'ἄσπιλος',
     translit: 'aspilos',
     pronunciation: 'AH-spih-loss',
     strongs: 'G784',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'unstained, unblemished',
     semanticRange: [
@@ -240,7 +232,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καθαρός', translit: 'katharos', note: 'pure, clean — the broader cultic field' },
     ],
     notes:
-      'Sacrificial vocabulary — used of the unblemished Passover lamb. James applies cultic purity language to ordinary ethical life lived in the κόσμος (world-system).',
+      'Unstained, without spot. In 1 Pet 1:19 it stands beside ἄμωμος, the LXX\'s word for an unblemished sacrifice, describing Christ as a lamb without blemish or spot. The NT also uses it of a commandment or a life kept unstained (1 Tim 6:14; 2 Pet 3:14).',
   },
   astheneo: {
     lemma: 'ἀσθενέω',
@@ -262,14 +254,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἰάομαι', translit: 'iaomai', note: 'verb — to heal, the counterpart to ἀσθενέω' },
     ],
     notes:
-      'In Jas 5:14 the ἀσθενῶν is most naturally read as the physically ill — but the wider NT range includes spiritual weakness, so the elder\'s ministry is not strictly limited to the bedridden.',
+      'To be weak, to be sick. Used of physical illness (Mt 10:8; Jn 11:1) and of weakness in faith or conscience (Rom 14:1; 1 Cor 8:11).',
   },
   basilikos: {
     lemma: 'βασιλικός',
     translit: 'basilikos',
     pronunciation: 'bah-sih-lee-KOSS',
     strongs: 'G937',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'royal, befitting a king',
     semanticRange: [
@@ -284,14 +275,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'βασιλεία', translit: 'basileia', note: 'noun — kingdom, reign' },
     ],
     notes:
-      'James 2:8 calls the love-your-neighbor command the νόμον βασιλικόν — the "royal law." Either the law issued by the King, or the king-quality summary of the whole Torah, or both.',
+      'Royal, belonging to a king. It can describe a king\'s official (Jn 4:46), his clothing (Acts 12:21) or his country (Acts 12:20).',
   },
   chalinagogeo: {
     lemma: 'χαλιναγωγέω',
     translit: 'chalinagōgeō',
     pronunciation: 'khal-in-ah-go-GEH-oh',
     strongs: 'G5468',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to bridle, to lead by a bit',
     semanticRange: [
@@ -305,14 +295,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἄγω', translit: 'agō', note: 'second element — to lead' },
     ],
     notes:
-      'Both NT uses are James\'s (1:26; 3:2). The compound is "bridle-lead" — the horse vocabulary that runs through Jas 3 (bit, rudder, tongue) starts here.',
+      'A compound, "to lead with a bridle": to keep in check what would otherwise run free. It occurs only twice in the NT, both in James.',
   },
   charis: {
     lemma: 'χάρις',
     translit: 'charis',
     pronunciation: 'KHAR-iss',
     strongs: 'G5485',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'grace, favor, undeserved kindness',
     semanticRange: [
@@ -330,14 +319,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'εὐχαριστέω', translit: 'eucharisteō', note: 'verb — to give thanks (cf. Eucharist)' },
     ],
     notes:
-      'James 4:6 quotes Prov 3:34: God "gives greater χάρις" to the humble. χάρις is not abstract attitude — it is concrete divine giving in answer to a posture of need.',
+      'Grace, favor; also graciousness and thanks (Lk 17:9). Its central NT sense is favor freely given, the gift and the goodwill behind it together, on which Paul builds his gospel (Eph 2:8). It can also be favor someone enjoys, as Jesus grew in χάρις with God and people (Lk 2:52).',
   },
   chrusodaktulios: {
     lemma: 'χρυσοδακτύλιος',
     translit: 'chrusodaktulios',
     pronunciation: 'khroo-soh-dak-TOO-lee-oss',
     strongs: 'G5554',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'gold-ringed, wearing a gold ring',
     semanticRange: [
@@ -351,7 +339,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δάκτυλος', translit: 'daktylos', note: 'noun — finger' },
     ],
     notes:
-      'Hapax in the NT. In Roman society the gold ring marked the equestrian order — the second tier of the nobility. James paints the entering visitor in unmistakable status-iconography, then dares the assembly to seat him by it.',
+      'Gold-ringed: wearing a gold ring on the finger. The word occurs only once in the NT. In Roman society a gold ring marked the equestrian order, the second tier of the nobility.',
   },
   chera: {
     lemma: 'χήρα',
@@ -379,7 +367,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'daimoniōdēs',
     pronunciation: 'dai-mon-ee-OH-dace',
     strongs: 'G1141',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'demonic, of the demons',
     semanticRange: [
@@ -393,14 +380,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πνευματικός', translit: 'pneumatikos', note: 'antonym — spiritual, of the (Holy) Spirit' },
     ],
     notes:
-      'Hapax in NT. James intensifies his three-fold diagnosis of false wisdom: ἐπίγειος (this side of heaven), ψυχικός (soul-driven, not spirit-led), δαιμονιώδης (in the same family as demons).',
+      'Demonic: of the same kind as demons, or coming from them. The word occurs only once in the NT.',
   },
   diabolos: {
     lemma: 'διάβολος',
     translit: 'diabolos',
     pronunciation: 'dee-AH-bol-oss',
     strongs: 'G1228',
-    notesScope: ['james'],
     pos: 'Noun / Adjective',
     basicGloss: 'slanderer, the devil',
     semanticRange: [
@@ -415,7 +401,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'διαβάλλω', translit: 'diaballō', note: 'verb root — to throw across, accuse' },
     ],
     notes:
-      'Greek διαβάλλω is "throw across" — to hurl accusations between parties. James 4:7 commands ἀντίστητε ("stand against") the διάβολος; the slanderer flees from the one who stands.',
+      'Slanderer, the accuser. From διαβάλλω, "to throw across": to hurl accusations between parties. As a title it names the devil, the one who accuses (Rev 12:9–10).',
   },
   diakrino: {
     lemma: 'διακρίνω',
@@ -445,7 +431,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'dikaioō',
     pronunciation: 'dih-kai-OH-oh',
     strongs: 'G1344',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to declare righteous, to vindicate',
     semanticRange: [
@@ -462,14 +447,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δικαίωμα', translit: 'dikaiōma', note: 'a righteous decree or act' },
     ],
     notes:
-      'Paul (Rom 4) uses δικαιόω forensically of God\'s declaring sinners righteous by faith alone. James (Jas 2:21, 24, 25) uses the same verb of the visible vindication of that faith by works. Calvin: faith alone justifies, but the faith that justifies is not alone.',
+      'To declare righteous, to vindicate. Paul (Rom 3–4) uses δικαιόω of God declaring sinners righteous by faith; some traditions read it as also making righteous. The same verb can describe a person or a claim being shown to be in the right (Lk 7:35).',
   },
   dikaiosune: {
     lemma: 'δικαιοσύνη',
     translit: 'dikaiosynē',
     pronunciation: 'dih-kai-oh-SOO-nay',
     strongs: 'G1343',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'righteousness — covenant rightness with God and neighbor',
     semanticRange: [
@@ -486,14 +470,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δικαίωμα', translit: 'dikaiōma', note: 'a righteous act, decree, or requirement' },
     ],
     notes:
-      'Don\'t collapse to moralism or imputed righteousness alone. James 1:20 stays in the relational/ethical register — the kind of right-with-God-and-neighbor life that human ὀργή cannot produce.',
+      'Righteousness: covenant rightness with God and neighbor. It is neither bare moralism nor only an imputed standing. Context decides whether the weight falls on God\'s verdict, on the gift, or on the life lived in right relationship.',
   },
   dipsuchos: {
     lemma: 'δίψυχος',
     translit: 'dipsuchos',
     pronunciation: 'DIP-soo-khoss',
     strongs: 'G1374',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'two-souled, divided in loyalty',
     semanticRange: [
@@ -509,14 +492,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἁπλοῦς', translit: 'haplous', note: 'antonym — single, undivided in loyalty' },
     ],
     notes:
-      'James appears to have coined this word. Both NT uses are his (1:8; 4:8). Not "indecisive" — "loyal to two masters."',
+      'Two-souled: divided in loyalty, not simply indecisive. Both NT uses are in James, and he may have coined the word.',
   },
   dokimion: {
     lemma: 'δοκίμιον',
     translit: 'dokimion',
     pronunciation: 'doh-KIH-mee-on',
     strongs: 'G1383',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'a testing, the proving of something genuine',
     semanticRange: [
@@ -532,14 +514,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀδόκιμος', translit: 'adokimos', note: 'antonym — disqualified, failing the assay' },
     ],
     notes:
-      'Metallurgical metaphor: the assay process that separates real metal from dross. Used in 1 Pet 1:7 of faith refined by fire — the same image James reaches for here.',
+      'The testing, or the proven genuineness that testing reveals. A metallurgical metaphor: the assay that separates real metal from dross. 1 Pet 1:7 uses it of faith refined by fire.',
   },
   doulos: {
     lemma: 'δοῦλος',
     translit: 'doulos',
     pronunciation: 'DOO-loss',
     strongs: 'G1401',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'bondservant, slave',
     semanticRange: [
@@ -556,14 +537,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὑπηρέτης', translit: 'hypēretēs', note: 'under-rower, subordinate attendant' },
     ],
     notes:
-      'James, brother of the Lord, opens by self-identifying not as kin but as δοῦλος — a covenant title carried by Moses, the prophets, and Paul. Modern English "servant" undersells the total-ownership claim.',
+      'A slave or bondservant: someone wholly owned by a master. In the Bible it is also a covenant title, carried by Moses, the prophets and Paul. Modern English "servant" undersells the total-ownership claim.',
   },
   echthra: {
     lemma: 'ἔχθρα',
     translit: 'echthra',
     pronunciation: 'EKH-thra',
     strongs: 'G2189',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'enmity, hostility',
     semanticRange: [
@@ -578,14 +558,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φιλία', translit: 'philia', note: 'antonym in Jas 4:4 — friendship, affection' },
     ],
     notes:
-      'James 4:4 turns φιλία (friendship with the world) and ἔχθρα (enmity with God) into mirror categories. The choice is structural, not affective: there is no neutral third option.',
+      'Enmity, hostility. Paul describes the mind set on the flesh as ἔχθρα against God (Rom 8:7), and the cross as the place where that enmity was put to death (Eph 2:16).',
   },
   eirenikos: {
     lemma: 'εἰρηνικός',
     translit: 'eirēnikos',
     pronunciation: 'ay-ray-nih-KOSS',
     strongs: 'G1516',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'peaceable, peace-making',
     semanticRange: [
@@ -601,14 +580,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'εἰρηνεύω', translit: 'eirēneuō', note: 'verb — to live at peace' },
     ],
     notes:
-      'εἰρήνη in NT carries Hebrew שָׁלוֹם — not just absence of conflict but ordered wholeness. James 3:17 lists εἰρηνικός as a defining mark of the wisdom from above.',
+      'Peaceable, making for peace. It shares the weight of εἰρήνη, which in the NT carries Hebrew שָׁלוֹם: not only the absence of conflict but ordered wholeness (Heb 12:11).',
   },
   eleos: {
     lemma: 'ἔλεος',
     translit: 'eleos',
     pronunciation: 'EH-leh-oss',
     strongs: 'G1656',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'mercy, compassion toward the suffering',
     semanticRange: [
@@ -624,14 +602,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'οἰκτιρμός', translit: 'oiktirmos', note: 'compassion, tender mercies (Rom 12:1)' },
     ],
     notes:
-      'In LXX, ἔλεος often translates חֶסֶד — covenant loyalty in action. James 2:13 makes mercy a believer\'s defining mark: "mercy triumphs over judgment."',
+      'Mercy: compassion that acts toward the suffering. In the LXX ἔλεος often translates חֶסֶד, covenant loyalty in action.',
   },
   eleutheria: {
     lemma: 'ἐλευθερία',
     translit: 'eleutheria',
     pronunciation: 'el-ew-ther-EE-ah',
     strongs: 'G1657',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'freedom, liberty',
     semanticRange: [
@@ -647,14 +624,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐλευθερόω', translit: 'eleutheroō', note: 'verb — to set free' },
     ],
     notes:
-      'James\'s "law of liberty" (1:25; 2:12) is not freedom from law — it is the law\'s purpose accomplished: a heart so reshaped that obedience is freely given, not extracted.',
+      'Freedom, liberty. The NT uses it of freedom from the yoke of slavery (Gal 5:1), a freedom given for serving one another in love, not for indulging the flesh (Gal 5:13).',
   },
   elaion: {
     lemma: 'ἔλαιον',
     translit: 'elaion',
     pronunciation: 'EH-lai-on',
     strongs: 'G1637',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'olive oil',
     semanticRange: [
@@ -670,7 +646,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'χρῖσμα', translit: 'chrisma', note: 'anointing — the more sacral noun' },
     ],
     notes:
-      'In the first century, ἔλαιον was both medicine (Lk 10:34, Good Samaritan) and sacrament (priestly anointing). James 5:14\'s anointing-with-oil holds both — pastoral care that is also a sign of the Lord\'s naming.',
+      'Olive oil. In the first century it was both medicine (Lk 10:34, the Good Samaritan) and sign (priestly and royal anointing), as well as the oil of lamps and hospitality.',
   },
   emphutos: {
     lemma: 'ἔμφυτος',
@@ -699,7 +675,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'engizō',
     pronunciation: 'eng-GEED-zo',
     strongs: 'G1448',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to come near, approach',
     semanticRange: [
@@ -714,14 +689,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'προσέρχομαι', translit: 'proserchomai', note: 'to come toward, approach' },
     ],
     notes:
-      'James 4:8 — "draw near to God and he will draw near to you" — uses ἐγγίζω of mutual covenantal approach. The pattern is OT cultic: the priest who drew near to the altar was the priest God drew near to.',
+      'To come near, to approach. It can be spatial, temporal (the kingdom has drawn near, Mk 1:15) or relational. Hebrews speaks of the better hope through which believers draw near to God (Heb 7:19).',
   },
   entole: {
     lemma: 'ἐντολή',
     translit: 'entolē',
     pronunciation: 'en-toh-LAY',
     strongs: 'G1785',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'a commandment, an order',
     semanticRange: [
@@ -736,14 +710,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐντέλλομαι', translit: 'entellomai', note: 'verb — to command, give orders' },
     ],
     notes:
-      'James 2:8–11 treats νόμος as a unified whole — break one ἐντολή, break all. The Torah is not a checklist of separable rules; it is the moral architecture of a single covenant.',
+      'A commandment, an order. Jesus sums up the commandments of the Torah in love of God and love of neighbor (Mt 22:36–40).',
   },
   epigeios: {
     lemma: 'ἐπίγειος',
     translit: 'epigeios',
     pronunciation: 'eh-PIH-gay-oss',
     strongs: 'G1919',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'earthly, of this lower world',
     semanticRange: [
@@ -758,7 +731,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐπουράνιος', translit: 'epouranios', note: 'antonym — heavenly, of the upper realm' },
     ],
     notes:
-      'James 3:15 stacks three adjectives — earthly, ψυχικός, demonic — for wisdom that does not come ἄνωθεν (from above). ἐπίγειος locates such wisdom by altitude: it does not see beyond ground level.',
+      'Earthly, belonging to this lower world, set against what is heavenly (Jn 3:12; 1 Cor 15:40; Phil 3:19).',
   },
   epithumia: {
     lemma: 'ἐπιθυμία',
@@ -787,7 +760,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'ergon',
     pronunciation: 'EHR-gon',
     strongs: 'G2041',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'work, deed, action',
     semanticRange: [
@@ -804,18 +776,17 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πίστις', translit: 'pistis', note: 'paired in Jas 2 — faith demonstrated by works' },
     ],
     notes:
-      'The Paul/James apparent contradiction dissolves when we read each in his own argument: Paul rejects merit-earning ἔργα as the ground of acceptance; James insists obedient ἔργα as the evidence of acceptance.',
+      'Work, deed, action. Paul sets works against grace as the ground of salvation (Eph 2:9) and speaks of the good works believers are created for (Eph 2:10).',
   },
   eritheia: {
     lemma: 'ἐριθεία',
     translit: 'eritheia',
     pronunciation: 'er-ih-THAY-ah',
     strongs: 'G2052',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'selfish ambition, partisan rivalry',
     semanticRange: [
-      'paid labor, mercenary work (Aristotle\'s original sense)',
+      'self-seeking, canvassing for office (Aristotle, Politics); from ἔριθος, a hired worker',
       'partisan / factional ambition (Pauline usage)',
       'self-serving rivalry within a community',
     ],
@@ -826,7 +797,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φιλονεικία', translit: 'philoneikia', note: 'love of strife, contentiousness' },
     ],
     notes:
-      'Etymologically not from ἔρις (strife) but ἔριθος (hired worker). Aristotle uses it of mercenary self-interest. James 3:14 pairs it with ζῆλος as the engine of the false wisdom.',
+      'Selfish ambition, partisan rivalry. Etymologically not from ἔρις (strife) but from ἔριθος (hired worker): Aristotle uses it of self-seeking in politics. Paul lists it among the works of the flesh (Gal 5:20).',
   },
   euche: {
     lemma: 'εὐχή',
@@ -847,14 +818,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'προσευχή', translit: 'proseuchē', note: 'the more common NT word for prayer' },
     ],
     notes:
-      'Jas 5:15 uses εὐχή for "the prayer of faith" that saves the sick. The word can mean vow as well as prayer — fittingly, since the prayer is bound to elders and oil and community accountability.',
+      'Prayer, and also a vow (Acts 18:18; 21:23). The two senses sit close: a prayer can bind the one who prays.',
   },
   eulogeo: {
     lemma: 'εὐλογέω',
     translit: 'eulogeō',
     pronunciation: 'yoo-log-EH-oh',
     strongs: 'G2127',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to bless, to speak well of',
     semanticRange: [
@@ -870,14 +840,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'κατάρα', translit: 'katara', note: 'antonym in Jas 3:9–10 — curse' },
     ],
     notes:
-      'James 3:9–10 names the absurdity: with the same mouth we εὐλογέω the Father and καταρώμεθα (curse) people made in his image. Same organ, opposite directions — the contradiction is the indictment.',
+      'To bless, to speak well of. Used of praising God, of God blessing people, and of people blessing one another, including those who curse them (Lk 6:28).',
   },
   exomologeo: {
     lemma: 'ἐξομολογέω',
     translit: 'exomologeō',
     pronunciation: 'ex-om-ol-og-EH-oh',
     strongs: 'G1843',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to confess openly, to acknowledge fully',
     semanticRange: [
@@ -892,7 +861,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐξαγγέλλω', translit: 'exangellō', note: 'to declare publicly' },
     ],
     notes:
-      'James 5:16 — "confess your sins to one another and pray for one another." The middle voice + the ἐξ- intensifier marks a thorough, out-loud, mutual confession, not silent self-acknowledgement.',
+      'To confess openly, to acknowledge fully. The ἐξ- prefix intensifies: a thorough, out-loud acknowledgement, whether of sins (Mt 3:6) or of God\'s praise (Rom 14:11).',
   },
   georgos: {
     lemma: 'γεωργός',
@@ -912,14 +881,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἔργον', translit: 'ergon', note: 'work — second element of the compound (land-worker)' },
     ],
     notes:
-      'γῆ ("land") + ἔργον ("work") = "land-worker." The metaphor in Jas 5:7 turns on the farmer\'s waiting: he cannot rush the rains, but he plants and tends in confident expectation. So too the believer waiting for the παρουσία.',
+      'A farmer, a land-worker: γῆ ("land") + ἔργον ("work"). Jesus\' parables use it of the tenants of a vineyard (Mk 12:1–9), and Paul of the hard-working farmer who first shares the crop (2 Tim 2:6).',
   },
   glossa: {
     lemma: 'γλῶσσα',
     translit: 'glōssa',
     pronunciation: 'GLOH-sah',
     strongs: 'G1100',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'tongue, language',
     semanticRange: [
@@ -934,14 +902,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λαλιά', translit: 'lalia', note: 'speech, the act of speaking' },
     ],
     notes:
-      'James 3 makes γλῶσσα the chapter\'s organizing organ: small, unruly, disproportionate in power. The tongue is not the problem; what comes out of it diagnoses the heart that drives it.',
+      'Tongue, and by extension a language (Acts 2:4). As an organ it stands for speech. What comes out of it reveals the heart behind it: compare Mt 12:34, where the mouth speaks out of what fills the heart.',
   },
   hagnos: {
     lemma: 'ἁγνός',
     translit: 'hagnos',
     pronunciation: 'hag-NOSS',
     strongs: 'G53',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'pure, holy, undefiled',
     semanticRange: [
@@ -957,7 +924,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καθαρός', translit: 'katharos', note: 'pure, clean' },
     ],
     notes:
-      'James 3:17 lists ἁγνός as the first quality of the wisdom from above. The cultic edge matters: this wisdom is fit to come into God\'s presence, not merely well-mannered.',
+      'Pure, holy, undefiled. In Greek and in the LXX it can describe ritual purity; in the NT it is moral purity (1 Jn 3:3; Phil 4:8).',
   },
   hamartia: {
     lemma: 'ἁμαρτία',
@@ -987,7 +954,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'haplōs',
     pronunciation: 'hap-LOSE',
     strongs: 'G574',
-    notesScope: ['james'],
     pos: 'Adverb',
     basicGloss: 'generously / single-mindedly / without reservation',
     semanticRange: [
@@ -1003,14 +969,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δίψυχος', translit: 'dipsuchos', note: 'antonym in James — two-souled, divided' },
     ],
     notes:
-      'Translators split: "generously" (ESV/NIV) vs "without reproach"/"singly" (older). The root ἁπλοῦς means "single, undivided," opposite of the διψυχος ("two-souled") man in v8 — God\'s giving is the antithesis of doubting.',
+      'Singly, without reservation. Translators split between "generously" and "singly". The root ἁπλοῦς means "single, undivided".',
   },
   hedone: {
     lemma: 'ἡδονή',
     translit: 'hēdonē',
     pronunciation: 'hay-don-AY',
     strongs: 'G2237',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'pleasure, sensual gratification',
     semanticRange: [
@@ -1025,14 +990,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πάθος', translit: 'pathos', note: 'passion — neighbor in the NT vice lists' },
     ],
     notes:
-      'James 4:1–3 names ἡδοναί as the warring soldiers inside the soul. The hēdonē-driven heart asks God for resources to fund its own indulgence — and is shocked when God declines.',
+      'Pleasure, especially the gratification of desire. In the NT it is almost always pleasure that competes with God (Lk 8:14; Tit 3:3).',
   },
   holokleros: {
     lemma: 'ὁλόκληρος',
     translit: 'holoklēros',
     pronunciation: 'hol-OK-lay-ross',
     strongs: 'G3648',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'whole in every part, intact, undamaged',
     semanticRange: [
@@ -1048,14 +1012,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'τέλειος', translit: 'teleios', note: 'paired with ὁλόκληρος in Jas 1:4 — mature in goal' },
     ],
     notes:
-      'Paired with τέλειος in v4: not just mature in goal (τέλειος) but unbroken in every component (ὁλόκληρος). Two complementary metaphors for one wholeness.',
+      'Whole in every part, intact. Paul prays that spirit, soul and body be kept ὁλόκληρος (1 Thess 5:23).',
   },
   horkos: {
     lemma: 'ὅρκος',
     translit: 'horkos',
     pronunciation: 'HOR-koss',
     strongs: 'G3727',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'an oath, a sworn vow',
     semanticRange: [
@@ -1069,14 +1032,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὁρκωμοσία', translit: 'horkōmosia', note: 'oath-taking, especially God\'s oath to his Son (Heb 7:20–21)' },
     ],
     notes:
-      'James 5:12 echoes Mt 5:33–37 — "let your yes be yes, your no be no." The first-century world was awash in graded oaths (by heaven, by Jerusalem, by one\'s head) used to evade commitment. James calls for the speech that needs no oath.',
+      'An oath, a sworn vow. The first-century world was awash in graded oaths (by heaven, by Jerusalem, by one\'s head) used to evade commitment. Jesus calls for speech that needs no oath (Mt 5:33–37).',
   },
   huperephanos: {
     lemma: 'ὑπερήφανος',
     translit: 'hyperēphanos',
     pronunciation: 'hoo-per-AY-fan-oss',
     strongs: 'G5244',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'arrogant, showing oneself above others',
     semanticRange: [
@@ -1092,14 +1054,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ταπεινός', translit: 'tapeinos', note: 'antonym in Jas 4:6 — humble' },
     ],
     notes:
-      'Literally "showing oneself over" — the strut of self-exhibition. James 4:6 (quoting Prov 3:34 LXX) places ὑπερήφανος as God\'s structural opposite: grace flows downhill, away from the elevated self.',
+      'Arrogant, literally "showing oneself over": the strut of self-exhibition. Prov 3:34 (LXX) makes the proud God\'s structural opposite (Lk 1:51; 1 Pet 5:5).',
   },
   huetos: {
     lemma: 'ὑετός',
     translit: 'huetos',
     pronunciation: 'hoo-eh-TOSS',
     strongs: 'G5205',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'rain',
     semanticRange: [
@@ -1113,14 +1074,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὄψιμος', translit: 'opsimos', note: 'late rain (Mar–Apr; before harvest)' },
     ],
     notes:
-      'Palestinian agriculture depended on πρόϊμος + ὄψιμος rains. Both are named in Jas 5:7. James\'s readers heard the prophets (Deut 11:14; Joel 2:23): rain is covenant blessing, withheld for covenant breach. The farmer\'s patience is faith that the covenant still holds.',
+      'Rain. In the land of the Bible, agriculture depended on the early and the late rains. Scripture hears rain as covenant blessing, withheld for covenant breach (Deut 11:14; Joel 2:23).',
   },
   hupomone: {
     lemma: 'ὑπομονή',
     translit: 'hypomonē',
     pronunciation: 'hoo-pom-on-AY',
     strongs: 'G5281',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'steadfast endurance, patient remaining-under',
     semanticRange: [
@@ -1137,7 +1097,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'καρτερία', translit: 'karteria', note: 'classical Greek — perseverance, toughness' },
     ],
     notes:
-      'ὑπό ("under") + μονή ("remaining"). Not Stoic detachment — active, hope-fueled remaining under weight. Forms an inclusio in James: from 1:3–4 to 5:11, the whole letter is bracketed by ὑπομονή.',
+      'Endurance: from ὑπό ("under") and μονή ("remaining"). Not Stoic detachment, but active, hope-fueled remaining under weight (Rom 5:3–4; Heb 12:1).',
   },
   hupotasso: {
     lemma: 'ὑποτάσσω',
@@ -1158,14 +1118,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀντιτάσσω', translit: 'antitassō', note: 'antonym — to oppose, range against' },
     ],
     notes:
-      'Military vocabulary — to place oneself in formation under a commander. Jas 4:7 pairs ὑποτάγητε (submit to God) with ἀντίστητε (resist the devil): the two postures are opposite faces of one allegiance.',
+      'To place under, to subject; in the middle voice, to submit oneself. It is the NT\'s usual word for willing submission (Rom 13:1; Eph 5:21).',
   },
   iaomai: {
     lemma: 'ἰάομαι',
     translit: 'iaomai',
     pronunciation: 'ee-AH-oh-mai',
     strongs: 'G2390',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to heal, to restore to wholeness',
     semanticRange: [
@@ -1180,14 +1139,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'σῴζω', translit: 'sōzō', note: 'to save, to deliver — overlaps with healing in the Gospels' },
     ],
     notes:
-      'James 5:16 promises healing through confession + prayer + community. The verb is deliberately broader than physical cure: ἰαθῆτε ranges across body, conscience, and broken relationship.',
+      'To heal, to restore. Used of bodies (Lk 6:19) and, figuratively, of hearts and sins (Mt 13:15; 1 Pet 2:24).',
   },
   karpos: {
     lemma: 'καρπός',
     translit: 'karpos',
     pronunciation: 'kar-POSS',
     strongs: 'G2590',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'fruit, produce, result',
     semanticRange: [
@@ -1202,14 +1160,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'γεωργός', translit: 'geōrgos', note: 'the farmer who awaits the καρπός' },
     ],
     notes:
-      'James 3:18 names εἰρήνη as the soil where the καρπός of δικαιοσύνη is sown and harvested. The agricultural metaphor is precise: peace is not the fruit but the field. Without that soil, righteousness does not grow.',
+      'Fruit, produce, result. A natural image for what a life yields: the fruit of the Spirit (Gal 5:22), or fruit in keeping with repentance (Mt 3:8).',
   },
   katalaleo: {
     lemma: 'καταλαλέω',
     translit: 'katalaleō',
     pronunciation: 'kat-al-al-EH-oh',
     strongs: 'G2635',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to speak against, to slander',
     semanticRange: [
@@ -1224,14 +1181,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'βλασφημία', translit: 'blasphēmia', note: 'broader — defamatory speech against God or man' },
     ],
     notes:
-      'James 4:11–12 names καταλαλεῖν as judging the law itself. The slanderer sets himself above the law, taking the seat of the one Lawgiver who can save and destroy.',
+      'To speak against, to slander: to run someone down, usually behind their back (1 Pet 2:12; 3:16).',
   },
   katara: {
     lemma: 'κατάρα',
     translit: 'katara',
     pronunciation: 'kat-AH-rah',
     strongs: 'G2671',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'a curse, an imprecation',
     semanticRange: [
@@ -1246,14 +1202,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'εὐλογία', translit: 'eulogia', note: 'antonym — blessing' },
     ],
     notes:
-      'James 3:10: "blessing and cursing come out of the same mouth — these things ought not to be so." The verse is not weak counsel but covenant horror — the mouth that blesses God cannot curse the imago dei.',
+      'A curse, an imprecation: the opposite of blessing. Paul uses it of the law\'s curse that Christ became for us (Gal 3:10, 13).',
   },
   kosmos: {
     lemma: 'κόσμος',
     translit: 'kosmos',
     pronunciation: 'KOSS-moss',
     strongs: 'G2889',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'world, ordered system, adornment',
     semanticRange: [
@@ -1269,14 +1224,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'αἰών', translit: 'aiōn', note: 'age, era — temporal counterpart to spatial κόσμος' },
     ],
     notes:
-      'κόσμος has wildly different valences across the NT — "God so loved the κόσμος" (Jn 3:16) and "do not love the κόσμος" (1 Jn 2:15) describe two different referents. James 1:27 and 4:4 use it of the fallen world-system, not creation. Context governs which sense.',
+      'κόσμος has wildly different senses across the NT: the created order, humanity, adornment, or the fallen world-system. "God so loved the κόσμος" (Jn 3:16) and "do not love the κόσμος" (1 Jn 2:15) describe two different referents. Context governs which sense is in play.',
   },
   krisis: {
     lemma: 'κρίσις',
     translit: 'krisis',
     pronunciation: 'KREE-sis',
     strongs: 'G2920',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'judgment, decision, verdict',
     semanticRange: [
@@ -1293,7 +1247,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'κριτήριον', translit: 'kritērion', note: 'a court, the place where κρίσις happens' },
     ],
     notes:
-      'James 2:13 sets ἔλεος (mercy) and κρίσις (judgment) in a contest mercy wins — "mercy triumphs over judgment." Not because justice fails but because in Christ judgment is satisfied and mercy released.',
+      'Judgment, decision, verdict. It can name the act of judging, the verdict reached, or the condemnation that follows (Jn 5:24, 29).',
   },
   kurios: {
     lemma: 'κύριος',
@@ -1323,7 +1277,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'logos',
     pronunciation: 'LO-goss',
     strongs: 'G3056',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'word, message, account, reason',
     semanticRange: [
@@ -1341,14 +1294,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λαλιά', translit: 'lalia', note: 'speech, talk — informal' },
     ],
     notes:
-      'Across James 1 the λόγος is the gospel of new birth (v18), the implanted saving word (v21), and the standard for obedience (v22–25). It is never abstract reason — it is the announced message of Christ.',
+      'Word, saying, message, account, reason. In the NT it is often the announced message of God, the gospel (Acts 4:31; 1 Thess 2:13), and in John the Word who became flesh (Jn 1:1, 14).',
   },
   makrothumia: {
     lemma: 'μακροθυμία',
     translit: 'makrothumia',
     pronunciation: 'mak-roh-thoo-MEE-ah',
     strongs: 'G3115',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'long-suffering, patience with people',
     semanticRange: [
@@ -1364,14 +1316,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὑπομονή', translit: 'hypomonē', note: 'patience toward circumstances; μακροθυμία is toward people' },
     ],
     notes:
-      'μακρός (long) + θυμός (temper) — the long-fused soul that delays its anger. James 5:7–10 stacks μακροθυμία and ὑπομονή because waiting on God involves both: patience with people who wound and patience with circumstances that don\'t resolve.',
+      'μακρός (long) + θυμός (temper): the long-fused soul that delays its anger. It is listed among the fruit of the Spirit (Gal 5:22) and is above all patience with people.',
   },
   moichalis: {
     lemma: 'μοιχαλίς',
     translit: 'moichalis',
     pronunciation: 'moy-khal-EES',
     strongs: 'G3428',
-    notesScope: ['james'],
     pos: 'Noun (fem.) / Adjective',
     basicGloss: 'adulteress',
     semanticRange: [
@@ -1387,14 +1338,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πορνεία', translit: 'porneia', note: 'broader sexual infidelity — applied metaphorically in Rev 17' },
     ],
     notes:
-      'James 4:4 (μοιχαλίδες, "adulteresses!") uses the prophets\' shock-vocabulary (Hosea, Jer 3, Ezek 16): covenantal friendship with the world is spiritual adultery against the divine Husband.',
+      'Adulteress. The prophets used adultery as shock-vocabulary for covenant unfaithfulness (Hosea; Jer 3; Ezek 16), and Jesus speaks of an "adulterous generation" (Mt 12:39).',
   },
   nekros: {
     lemma: 'νεκρός',
     translit: 'nekros',
     pronunciation: 'neh-KROSS',
     strongs: 'G3498',
-    notesScope: ['james'],
     pos: 'Adjective / Noun',
     basicGloss: 'dead, a corpse',
     semanticRange: [
@@ -1410,14 +1360,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ζῶν', translit: 'zōn', note: 'antonym — living' },
     ],
     notes:
-      'James 2:17, 26: "faith without works is νεκρά." Not "weak faith" or "young faith" — corpse-faith. The metaphor is brutally biological: a body without breath is not asleep, it is dead.',
+      'Dead, a corpse. Used of physical death, of the spiritually dead (Eph 2:1), and of things without life in them.',
   },
   nomos: {
     lemma: 'νόμος',
     translit: 'nomos',
     pronunciation: 'NO-moss',
     strongs: 'G3551',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'law — the Torah, or a binding principle',
     semanticRange: [
@@ -1434,14 +1383,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐντολή', translit: 'entolē', note: 'a specific commandment within the νόμος' },
     ],
     notes:
-      'James\'s "perfect law of liberty" (v25) is not Mosaic legalism set against grace — it is the Torah read through Jesus, the same teaching Jesus called us to enact (Mt 5:17–20).',
+      'Law: the Torah, or a binding principle. Read through Jesus, the Torah is the teaching he came to fulfil, not to abolish (Mt 5:17–20).',
   },
   omnyo: {
     lemma: 'ὀμνύω',
     translit: 'omnyō',
     pronunciation: 'OM-noo-oh',
     strongs: 'G3660',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to swear, take an oath',
     semanticRange: [
@@ -1455,14 +1403,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ναί', translit: 'nai', note: 'yes — what James commends in place of an oath (5:12)' },
     ],
     notes:
-      'James 5:12 directly echoes Jesus (Mt 5:33–37). The Mishnah tractate Shevuot details an elaborate first-century oath-grading system used to evade commitment. James calls for a yes that needs no scaffolding.',
+      'To swear, to take an oath. Jesus faults oath distinctions that let people evade what they swore (Mt 23:16–22) and calls for a yes that needs no oath (Mt 5:33–37).',
   },
   orge: {
     lemma: 'ὀργή',
     translit: 'orgē',
     pronunciation: 'or-GAY',
     strongs: 'G3709',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'settled anger, wrath',
     semanticRange: [
@@ -1478,14 +1425,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'παροργίζω', translit: 'parorgizō', note: 'to provoke to anger (Eph 6:4)' },
     ],
     notes:
-      'James 1:19–20 names settled human ὀργή as incompatible with God\'s δικαιοσύνη. Not all anger is wrong (Jesus shows ὀργή in Mk 3:5), but the smoldering disposition does not produce covenantal rightness.',
+      'Anger, especially settled anger or wrath. Not all anger is wrong (Jesus looks on his opponents with ὀργή in Mk 3:5), but the smoldering disposition is warned against (Eph 4:31; Col 3:8). Used also of God\'s righteous wrath (Rom 1:18).',
   },
   orphanos: {
     lemma: 'ὀρφανός',
     translit: 'orphanos',
     pronunciation: 'or-fan-OSS',
     strongs: 'G3737',
-    notesScope: ['james'],
     pos: 'Adjective / Noun',
     basicGloss: 'orphaned, bereft of parents',
     semanticRange: [
@@ -1500,7 +1446,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'προσήλυτος', translit: 'prosēlytos', note: 'sojourner / convert — the third member of the OT triad' },
     ],
     notes:
-      'OT triad of the vulnerable: orphan, widow, sojourner (Deut 10:18). James names two of the three — first-century shorthand for "those with no one to advocate for them."',
+      'Orphaned, bereft. In the OT the orphan, the widow and the sojourner form the triad of the vulnerable, for whom God himself advocates (Deut 10:18). Jesus promises not to leave his disciples ὀρφανοί (Jn 14:18).',
   },
   parousia: {
     lemma: 'παρουσία',
@@ -1528,7 +1474,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'peirasmos',
     pronunciation: 'pay-ras-MOSS',
     strongs: 'G3986',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'trial, testing — sometimes temptation',
     semanticRange: [
@@ -1545,14 +1490,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'θλῖψις', translit: 'thlipsis', note: 'pressure, tribulation — the experience of trial from outside' },
     ],
     notes:
-      'James deliberately exploits the ambiguity: the same word covers God-permitted trials (v2) and inner enticement toward sin (v13–14). The contrast is the point — outside circumstances test; inside desire tempts.',
+      'Trial, testing, sometimes temptation. The same word covers an external trial that tests character and an inner enticement toward sin. Context, not the word alone, decides which is meant.',
   },
   peirazo: {
     lemma: 'πειράζω',
     translit: 'peirazō',
     pronunciation: 'pay-RAH-zoh',
     strongs: 'G3985',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to test, to tempt, to put to the proof',
     semanticRange: [
@@ -1569,14 +1513,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐκπειράζω', translit: 'ekpeirazō', note: 'intensified — to put fully to the test' },
     ],
     notes:
-      'The verb form of πειρασμός. Same dual-edge ambiguity — external testing in v2 vs. inner enticement toward sin in v13. Context, not the lexeme, decides which sense is in play.',
+      'To test, to tempt, to put to the proof. The verb shares the double edge of πειρασμός: testing for genuineness, or enticing toward evil. Context, not the lexeme, decides which sense is in play.',
   },
   phos: {
     lemma: 'φῶς',
     translit: 'phōs',
     pronunciation: 'fohs',
     strongs: 'G5457',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'light',
     semanticRange: [
@@ -1593,14 +1536,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φωστήρ', translit: 'phōstēr', note: 'a luminary, a light-source (Phil 2:15)' },
     ],
     notes:
-      'In v17 James calls God "the Father of the lights" (πατὴρ τῶν φώτων) — Creator of sun, moon, stars. The contrast: those lights shift across the sky; their Giver does not.',
+      'Light. In the Bible it runs from the light of creation (Gen 1:3) to Christ the light of the world (Jn 8:12) and God who dwells in unapproachable light (1 Tim 6:16).',
   },
   pistis: {
     lemma: 'πίστις',
     translit: 'pistis',
     pronunciation: 'PIS-tiss',
     strongs: 'G4102',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'faith, trust, faithfulness',
     semanticRange: [
@@ -1617,14 +1559,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀπιστία', translit: 'apistia', note: 'antonym — unbelief, faithlessness' },
     ],
     notes:
-      'James 2 is the great chapter for πίστις in action. James does not deny justification by πίστις; he denies that a πίστις that produces no ἔργα is the same πίστις that justifies. The demons in 2:19 have "belief" but not pistis-trust.',
+      'Faith, trust, faithfulness. In the NT it is rarely bare assent: it is trust that rests on God and shows itself in a life (Gal 5:6).',
   },
   philia: {
     lemma: 'φιλία',
     translit: 'philia',
     pronunciation: 'fih-LEE-ah',
     strongs: 'G5373',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'friendship, affectionate alliance',
     semanticRange: [
@@ -1640,14 +1581,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἔχθρα', translit: 'echthra', note: 'antonym in Jas 4:4 — enmity' },
     ],
     notes:
-      'Hapax in NT. In Hellenistic political vocabulary φιλία was treaty-language between states — a binding alliance, not mere affection. James 4:4 sets φιλία τοῦ κόσμου ("alliance with the world") against ἔχθρα τοῦ θεοῦ — an either/or treaty choice.',
+      'Friendship. In Hellenistic political vocabulary φιλία was also treaty-language between states: a binding alliance, not mere affection. The word occurs only once in the NT.',
   },
   planao: {
     lemma: 'πλανάω',
     translit: 'planaō',
     pronunciation: 'plan-AH-oh',
     strongs: 'G4105',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to lead astray, to wander',
     semanticRange: [
@@ -1662,14 +1602,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πλάνος', translit: 'planos', note: 'adjective / noun — deceiver' },
     ],
     notes:
-      'The verb behind "planet" — the wandering star, opposite of fixed. James 5:19–20 closes the letter with πλανάω: the community\'s task is to bring back the one who wanders. The act of restoration saves a soul.',
+      'To lead astray, to wander. The verb behind "planet": the wandering star, as opposed to the fixed ones. Used both of deception (Mt 24:4) and of the sheep that strays (Mt 18:12).',
   },
   plousios: {
     lemma: 'πλούσιος',
     translit: 'plousios',
     pronunciation: 'PLOO-see-oss',
     strongs: 'G4145',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'rich, wealthy',
     semanticRange: [
@@ -1685,14 +1624,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πτωχός', translit: 'ptōchos', note: 'antonym — destitute, beggar-poor' },
     ],
     notes:
-      'James uses πλούσιος in 1:10–11 and 5:1 with a sharp polemical edge — "the rich" as a moral category, not just a bank balance. The LXX prophets stand behind it.',
+      'Rich, wealthy. Scripture often treats the rich as a moral category, those who put their hope in wealth (1 Tim 6:17) or do violence to others (Mic 6:12). The NT also uses the word of God, rich in mercy (Eph 2:4).',
   },
   poietes: {
     lemma: 'ποιητής',
     translit: 'poiētēs',
     pronunciation: 'poy-ay-TACE',
     strongs: 'G4163',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'a doer, a maker',
     semanticRange: [
@@ -1708,14 +1646,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀκροατής', translit: 'akroatēs', note: 'antonym in James 1:22 — the hearer who does not act' },
     ],
     notes:
-      'English "poet" comes through this word — the Greek poet was the "maker." James reclaims the verb-of-action sense: a doer of the word, not a maker of poems.',
+      'A doer, a maker. English "poet" comes through this word: the Greek poet was the "maker". In the NT it keeps the verb\'s sense of action (Rom 2:13).',
   },
   pneuma: {
     lemma: 'πνεῦμα',
     translit: 'pneuma',
     pronunciation: 'puh-NEW-mah',
     strongs: 'G4151',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'spirit, breath, wind',
     semanticRange: [
@@ -1733,14 +1670,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'σῶμα', translit: 'sōma', note: 'body — third element of the human triad' },
     ],
     notes:
-      'James 4:5 is notoriously hard to translate: does the πνεῦμα God made dwell in us yearn jealously (the Spirit zealous for us) or yearn enviously (the human spirit prone to envy)? Either reading expects the reader to recognize divine πνεῦμα as the contested boundary.',
+      'Spirit, breath, wind. The one word moves between physical wind, the breath that animates a body, the human spirit, and the Spirit of God (Jn 3:8). Context decides which.',
   },
   polemos: {
     lemma: 'πόλεμος',
     translit: 'polemos',
     pronunciation: 'POL-eh-moss',
     strongs: 'G4171',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'war, armed conflict',
     semanticRange: [
@@ -1755,7 +1691,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'μάχη', translit: 'machē', note: 'paired in Jas 4:1 — fights, quarrels' },
     ],
     notes:
-      'James 4:1 names the assembly\'s πόλεμοι and μάχαι — wars and fights. The military vocabulary is deliberate: low-grade interpersonal grievances are theaters of the same war between flesh and Spirit.',
+      'War, armed conflict. The NT uses it of wars between nations (Mt 24:6) and of the war in heaven (Rev 12:7). It can also be used figuratively of conflict inside a community.',
   },
   prautes: {
     lemma: 'πραΰτης',
@@ -1784,7 +1720,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'prophētēs',
     pronunciation: 'pro-FAY-tace',
     strongs: 'G4396',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'a prophet, one who speaks for God',
     semanticRange: [
@@ -1799,14 +1734,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'προφητεία', translit: 'prophēteia', note: 'noun — prophecy, prophetic utterance' },
     ],
     notes:
-      'James 5:10 invokes the prophets as the working models of ὑπομονή — they spoke God\'s word and bore the suffering that followed. Their endurance, not their oratory, is the example.',
+      'A prophet, one who speaks for God. The prophets spoke God\'s word and often bore the suffering that followed (Mt 5:12; Heb 11:32–38).',
   },
   proseuchomai: {
     lemma: 'προσεύχομαι',
     translit: 'proseuchomai',
     pronunciation: 'pros-YOO-khom-ai',
     strongs: 'G4336',
-    notesScope: ['james'],
     pos: 'Verb',
     basicGloss: 'to pray, to address God',
     semanticRange: [
@@ -1822,14 +1756,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'δέομαι', translit: 'deomai', note: 'to beseech' },
     ],
     notes:
-      'James 5:13–18 contains the densest prayer-vocabulary in the NT epistles — seven prayer-words in six verses. Prayer is named as the believer\'s response to every condition: suffering, joy, illness, sin.',
+      'To pray, to address God. The general NT verb for prayer, in every condition of life (Mt 5:44; 1 Thess 5:17).',
   },
   prosopolepsia: {
     lemma: 'προσωπολημψία',
     translit: 'prosōpolēmpsia',
     pronunciation: 'pros-oh-poh-LAMP-see-ah',
     strongs: 'G4382',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'favoritism, partiality',
     semanticRange: [
@@ -1844,7 +1777,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λαμβάνω', translit: 'lambanō', note: 'to receive — second element' },
     ],
     notes:
-      'A Christian Greek coinage from a Hebrew idiom (לֹא תִּשָּׂא פָנִים — "to lift the face"). James 2:1 charges that προσωπολημψία is incompatible with allegiance to "our glorious Lord" — God is no face-receiver.',
+      'Favoritism, partiality. A Christian Greek coinage from a Hebrew idiom (נָשָׂא פָנִים, "to lift the face", that is, to show partiality). God is no respecter of faces (Rom 2:11; Eph 6:9; Col 3:25).',
   },
   psuchikos: {
     lemma: 'ψυχικός',
@@ -1866,14 +1799,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'σαρκικός', translit: 'sarkikos', note: 'fleshly — adjacent vice category in Paul' },
     ],
     notes:
-      'Translating ψυχικός is hard: "unspiritual" loses the contrast with πνευματικός; "soulish" is accurate but unfamiliar. In Jas 3:15 it sits between ἐπίγειος (earthly) and δαιμονιώδης (demonic) — wisdom run on natural life-breath, not on Spirit.',
+      'Natural, soulish: belonging to the ψυχή, natural life, as opposed to πνευματικός, what belongs to the Spirit (1 Cor 2:14; 15:44; Jude 19). "Unspiritual" loses that contrast; "soulish" keeps it but is unfamiliar.',
   },
   ptochos: {
     lemma: 'πτωχός',
     translit: 'ptōchos',
     pronunciation: 'p-toh-KHOSS',
     strongs: 'G4434',
-    notesScope: ['james'],
     pos: 'Adjective / Noun',
     basicGloss: 'destitute, beggarly poor',
     semanticRange: [
@@ -1889,14 +1821,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'πλούσιος', translit: 'plousios', note: 'antonym — rich' },
     ],
     notes:
-      'James 2:5 — "did not God choose the πτωχοί of the world to be rich in faith?" The same word the LXX uses of the anawim, YHWH\'s poor ones. The contrast with the gold-ringed visitor of 2:2 is sharp by design.',
+      'Poor, destitute: not merely of modest means but dependent on others. The LXX uses it of the anawim, YHWH\'s poor ones, and Jesus begins the beatitudes with them (Lk 6:20).',
   },
   pur: {
     lemma: 'πῦρ',
     translit: 'pur',
     pronunciation: 'poor',
     strongs: 'G4442',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'fire',
     semanticRange: [
@@ -1913,14 +1844,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'γέεννα', translit: 'geenna', note: 'Gehenna — the place James names as the tongue\'s fuel-source' },
     ],
     notes:
-      'James 3:5–6 piles up fire-words: a small flame, a forest ablaze, a tongue ignited by hell. The image is not poetic excess — it is the social mathematics of gossip in a small assembly.',
+      'Fire. A biblical image of judgment (Mt 3:12), of God\'s presence (Ex 3:2), and of testing that shows what a work is made of (1 Cor 3:13).',
   },
   sophia: {
     lemma: 'σοφία',
     translit: 'sophia',
     pronunciation: 'soh-FEE-ah',
     strongs: 'G4678',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'wisdom — skill in living well before God',
     semanticRange: [
@@ -1937,14 +1867,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'σύνεσις', translit: 'synesis', note: 'understanding, insight — the capacity to bring things together' },
     ],
     notes:
-      'James leans on the LXX-Proverbs trajectory, not Greek philosophy. The σοφία he urges is practical fear-of-God skill, contrasted later (3:15) with σοφία that is "earthly, soulish, demonic."',
+      'Wisdom. In Greek it ranges from practical skill to philosophical understanding (Acts 7:22; 1 Cor 1:22). Much biblical usage follows the LXX and Proverbs: skill in living well that begins with the fear of God (Prov 9:10).',
   },
   soma: {
     lemma: 'σῶμα',
     translit: 'sōma',
     pronunciation: 'SO-mah',
     strongs: 'G4983',
-    notesScope: ['james'],
     pos: 'Noun (neut.)',
     basicGloss: 'body — the physical person',
     semanticRange: [
@@ -1960,7 +1889,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'μέλος', translit: 'melos', note: 'a member, part of the body' },
     ],
     notes:
-      'James 3:2–6 makes σῶμα the integration target: the bridled tongue means the bridled σῶμα. The tongue is small but rules; what rules the tongue rules the body that rules the life.',
+      'Body: the physical person, and in Paul often the whole self as it lives and acts (Rom 12:1).',
   },
   stephanos: {
     lemma: 'στέφανος',
@@ -1989,7 +1918,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'synagōgē',
     pronunciation: 'soo-nah-go-GAY',
     strongs: 'G4864',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'a gathering, an assembly, a synagogue',
     semanticRange: [
@@ -2004,14 +1932,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐκκλησία', translit: 'ekklēsia', note: 'the more common NT word for the Christian gathering' },
     ],
     notes:
-      'James 2:2 calls the Christian gathering a συναγωγή — one of the earliest indicators of the Jewish-Christian register of the letter. The vocabulary still belongs to the Jewish covenantal world.',
+      'A gathering, an assembly; in the NT most often the Jewish synagogue as building and congregation (Lk 4:16).',
   },
   tapeinos: {
     lemma: 'ταπεινός',
     translit: 'tapeinos',
     pronunciation: 'tap-eh-NOSS',
     strongs: 'G5011',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'low in station, humble',
     semanticRange: [
@@ -2027,14 +1954,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ταπείνωσις', translit: 'tapeinōsis', note: 'humiliation, low estate (Jas 1:10 — pair to ταπεινός in v9)' },
     ],
     notes:
-      'In Greco-Roman moral usage ταπεινός was an insult ("base, mean-spirited"). The LXX inverted it: God lifts the ταπεινός. James 1:9 and 4:6 inherit the LXX trajectory.',
+      'Low in station, humble. In Greek moral usage ταπεινός often meant "base, mean-spirited". Biblical usage turns it to praise: Jesus calls himself lowly in heart (Mt 11:29), and God lifts the lowly (Lk 1:52).',
   },
   teleios: {
     lemma: 'τέλειος',
     translit: 'teleios',
     pronunciation: 'TEH-lay-oss',
     strongs: 'G5046',
-    notesScope: ['james'],
     pos: 'Adjective',
     basicGloss: 'mature, complete, having reached its goal',
     semanticRange: [
@@ -2051,14 +1977,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ὁλόκληρος', translit: 'holoklēros', note: 'paired in v4 — whole in every part' },
     ],
     notes:
-      'Modern English "perfect" implies flawlessness; τέλειος means having arrived at what one is for. A τέλειος believer in James is mature, not sinless.',
+      'Complete, mature: having arrived at what one is for (1 Cor 14:20; Phil 3:15). English "perfect" can suggest flawlessness, but the word\'s center is reaching the goal. In Mt 5:48 it names the Father\'s own completeness, which the disciples are to reflect.',
   },
   thanatos: {
     lemma: 'θάνατος',
     translit: 'thanatos',
     pronunciation: 'THAH-na-toss',
     strongs: 'G2288',
-    notesScope: ['james'],
     pos: 'Noun (masc.)',
     basicGloss: 'death — physical and/or spiritual',
     semanticRange: [
@@ -2075,14 +2000,13 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ζωή', translit: 'zōē', note: 'antonym — life' },
     ],
     notes:
-      'James 1:15 caps the gestation chain — desire conceives, sin is born, θάνατος is the final-stage birth. Likely full-spectrum: ruin in this life, separation from God now, and the eschatological second death.',
+      'Death, physical and spiritual. The NT uses it of the end of bodily life, of separation from God (Rom 6:23), and of the second death (Rev 20:14).',
   },
   threskeia: {
     lemma: 'θρησκεία',
     translit: 'thrēskeia',
     pronunciation: 'thray-SKAY-ah',
     strongs: 'G2356',
-    notesScope: ['james'],
     pos: 'Noun (fem.)',
     basicGloss: 'religious observance, the outward forms of devotion',
     semanticRange: [
@@ -2098,7 +2022,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'λατρεία', translit: 'latreia', note: 'service, worship — especially priestly/temple service' },
     ],
     notes:
-      'Not "religion" as belief-system in the modern sense. θρησκεία is the visible practice — rituals, fasts, alms. James doesn\'t devalue practice; he relocates it: caring for orphans and widows IS θρησκεία.',
+      'Religious observance: the visible practice of devotion (rituals, fasts, alms), not "religion" as a belief-system in the modern sense (Acts 26:5).',
   },
   zelos: {
     lemma: 'ζῆλος',
@@ -2120,7 +2044,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἐριθεία', translit: 'eritheia', note: 'paired in Jas 3:14, 16 — selfish ambition' },
     ],
     notes:
-      'Greek ζῆλος is morally ambiguous — context decides whether it is the prophet\'s fire or the rival\'s acid. In Jas 3:14 ("bitter ζῆλος") the qualifier closes the ambiguity: this is the curdled kind.',
+      'Zeal, jealousy. The word is morally ambiguous: it can be zeal for God (Rom 10:2; 2 Cor 11:2) or envious rivalry (Gal 5:20). Context decides which.',
   },
 
   // ─────────────────────────────────────────────────────────────────────
@@ -2241,7 +2165,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'χάρις', translit: 'charis', note: 'grace — same χαρ- root (gift / joy / favor)' },
     ],
     notes:
-      'Philippians is the χαίρω letter — Paul uses it 9× from a Roman prison cell, including the famous "rejoice in the Lord always; again I say, rejoice" (4:4). The verb is imperative twice in that verse; joy is commanded, not summoned by mood.',
+      'To rejoice, to be glad. It is also the everyday greeting χαῖρε, "greetings" (Lk 1:28; plural in Mt 28:9). Paul can give it as a command (Phil 4:4; 1 Thess 5:16): joy as a response to the Lord, not only a mood.',
   },
   chara: {
     lemma: 'χαρά',
@@ -2292,7 +2216,6 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
     translit: 'desmos',
     pronunciation: 'des-MOSS',
     strongs: 'G1199',
-    notesScope: ['philippians'],
     pos: 'Noun (masc.)',
     basicGloss: 'a bond, fetter, imprisonment',
     semanticRange: [
@@ -2308,7 +2231,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'φυλακή', translit: 'phylakē', note: 'guard / prison — the place of δεσμοί' },
     ],
     notes:
-      'Paul names his δεσμοί 6× in Philippians 1 (vv. 7, 13, 14, 17). The literal chains become the rhetorical anchor: this letter is from prison, and prison is the address from which the gospel\'s progress is being narrated.',
+      'A bond: a fetter or chain, and by extension imprisonment. Used literally of chains (Lk 8:29; Acts 16:26) and of an ailment that binds (Mk 7:35).',
   },
   doxa: {
     lemma: 'δόξα',
@@ -2733,7 +2656,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'ἀπιστέω', translit: 'apisteō', note: 'antonym — to disbelieve' },
     ],
     notes:
-      'NT πιστεύω is rarely intellectual assent only — the demons in Jas 2:19 "believe" without trusting. Johannine πιστεύω εἰς ("believe into") + accusative is a coined construction in Greek; it presses entrustment, not just cognition.',
+      'To believe, to trust, to entrust. In the NT it is rarely bare assent: John\'s "believe into" (πιστεύω εἰς, Jn 3:16) presses trust and entrustment, not only conviction.',
   },
   proseuche: {
     lemma: 'προσευχή',
@@ -2778,7 +2701,7 @@ export const LEXICON: Record<LemmaKey, LexEntry> = {
       { lemma: 'νοῦς', translit: 'nous', note: 'mind — adjacent faculty' },
     ],
     notes:
-      'Philippians runs on φρονέω — Paul uses it 10× across 4 chapters, more than any other letter. The whole letter is a campaign to shape the believers\' φρονεῖν — the disposition of mind that follows Christ\'s self-emptying (2:5: τοῦτο φρονεῖτε ἐν ὑμῖν ὃ καὶ ἐν Χριστῷ Ἰησοῦ).',
+      'To think, to be minded, to set one\'s mind on. It can be ordinary thinking (1 Cor 13:11), and often a settled disposition with the way of life that follows from it (Rom 8:5; Col 3:2). Paul uses it more in Philippians than in any other letter.',
   },
   prokope: {
     lemma: 'προκοπή',

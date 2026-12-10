@@ -547,14 +547,8 @@ export async function loadAlignmentFor(
         }
       }
       const k = `${slug}:${raw.chapter}:${verseStr}:${t.lemma}`;
-      // Re-point the lemma the renderer resolves the DEFINITION from to the
-      // Strong's-correct slug (homograph disambiguation — see strongsToSlug).
-      // Contextual glosses stay keyed on the original lemma; only which
-      // lexicon entry the popover shows changes. Falls back to the original
-      // slug when the token has no Strong's or no distinct entry maps to it
-      // (the overwhelmingly common non-homograph case:
-      // strongsToSlug[token.strongs] === t.lemma, so this is a no-op).
-      const effLemma = (normStrongs && strongsToSlug[normStrongs]) || t.lemma;
+      const effLemma =
+        (normStrongs && (handSlugByStrongs()[normStrongs] ?? strongsToSlug[normStrongs])) || t.lemma;
       // Both slugs matter on the lite path: `effLemma` is what the popover resolves a definition from,
       // and `t.lemma` is what the underline matcher and contextual glosses stay keyed on.
       if (usedSlugs) {
@@ -623,6 +617,58 @@ function normalizeStrongs(raw: string | undefined): string | null {
   const m = /^([GH])(\d+)([A-Za-z]?)$/.exec(raw.trim());
   if (!m) return null;
   return `${m[1]}${m[2].padStart(4, '0')}`;
+}
+
+let handSlugByStrongsCache: Readonly<Record<string, LemmaKey>> | null = null;
+
+function handSlugByStrongs(): Readonly<Record<string, LemmaKey>> {
+  if (!handSlugByStrongsCache) {
+    const value: Record<string, LemmaKey> = {};
+    for (const [slug, entry] of Object.entries(HAND_LEXICON)) {
+      const key = normalizeStrongs(entry.strongs);
+      if (key && !(key in value)) value[key] = slug;
+    }
+    handSlugByStrongsCache = value;
+  }
+  return handSlugByStrongsCache;
+}
+
+export type VerseGlosses = Readonly<Record<number, Readonly<Record<string, string>>>>;
+
+const verseGlossesCache = new Map<string, Promise<VerseGlosses>>();
+
+export function loadVerseGlosses(bookId: number, chapter: number): Promise<VerseGlosses> {
+  const slug = getBookSlug(bookId);
+  const loader = slug ? CHAPTER_LOADERS[`${slug}-${chapter}`] : undefined;
+  if (!slug || !loader) return Promise.resolve({});
+  const key = `${slug}-${chapter}`;
+  let cached = verseGlossesCache.get(key);
+  if (!cached) {
+    const prefix = `${slug}:${chapter}:`;
+    cached = loadContextual().then(async (contextual) => {
+      if (!Object.keys(contextual).some((k) => k.startsWith(prefix))) return {};
+      const chapterMod = await loader();
+      const raw: GeneratedAlignment = chapterMod.default;
+      const glosses: Record<number, Record<string, string>> = {};
+      for (const [verse, tokens] of Object.entries(raw.verses)) {
+        for (const t of tokens) {
+          const gloss = contextual[`${prefix}${verse}:${t.lemma}`];
+          const strongs = normalizeStrongs(t.strongs);
+          if (!gloss || !strongs) continue;
+          glosses[Number(verse)] ??= {};
+          glosses[Number(verse)][strongs] = gloss;
+        }
+      }
+      return glosses;
+    });
+    verseGlossesCache.set(key, cached);
+    cached.catch(() => verseGlossesCache.delete(key));
+  }
+  return cached;
+}
+
+export function strongsGlossKey(strongs: string): string | null {
+  return normalizeStrongs(strongs);
 }
 
 let strongsIndexPromise: Promise<Readonly<Record<string, LexEntry>>> | null = null;
